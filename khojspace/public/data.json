@@ -1,1 +1,119 @@
-{"properties":[],"history":[],"updated_at":null}
+{
+  "properties": [
+    {
+      "id": "cd9775ba8ce2dbb7fce1",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-pulchowk-11898998",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 142000,
+      "rooms": null,
+      "distance": 2.13,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-11-24",
+      "posted_latest": "2026-11-24",
+      "date_reported": "2026-11-24T16:29:32Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T07:51:38.011685+00:00",
+      "lastSeen": "2026-12-02T07:51:38.011685+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T07:51:38.011685+00:00",
+          "rent": 142000
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-02T07:51:38.011685+00:00",
+      "checked": 39,
+      "accepted": 1,
+      "new": 1,
+      "sources": [
+        {
+          "source": "Realty Nepal",
+          "status": "1 candidate links"
+        },
+        {
+          "source": "NepalSpace",
+          "status": "5 candidate links"
+        },
+        {
+          "source": "NiceHomes",
+          "status": "HTTPError"
+        },
+        {
+          "source": "Gharghaderi",
+          "status": "4 candidate links"
+        },
+        {
+          "source": "Basobaas",
+          "status": "0 candidate links"
+        },
+        {
+          "source": "Khojdeu",
+          "status": "0 candidate links"
+        },
+        {
+          "source": "Nepal Niwas",
+          "status": "6 candidate links"
+        },
+        {
+          "source": "Ghar Bhada",
+          "status": "6 candidate links"
+        },
+        {
+          "source": "Leaf Property Hub",
+          "status": "0 candidate links"
+        },
+        {
+          "source": "Hamrobazar",
+          "status": "0 candidate links"
+        },
+        {
+          "source": "CharKilla",
+          "status": "5 candidate links"
+        },
+        {
+          "source": "SastoRent",
+          "status": "0 candidate links"
+        },
+        {
+          "source": "Property Door Key",
+          "status": "0 candidate links"
+        },
+        {
+          "source": "Nepal Real Estate Solution",
+          "status": "6 candidate links"
+        },
+        {
+          "source": "Everest Realty",
+          "status": "2 candidate links"
+        },
+        {
+          "source": "Tiger Nivas",
+          "status": "0 candidate links"
+        },
+        {
+          "source": "Office Space Nepal",
+          "status": "ValueError"
+        },
+        {
+          "source": "Rental Nepal",
+          "status": "4 candidate links"
+        },
+        {
+          "source": "Nawa Niwas",
+          "status": "6 candidate links"
+        },
+        {
+          "source": "Property Karobar",
+          "status": "6 candidate links"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-02T07:51:38.011685+00:00"
+}
