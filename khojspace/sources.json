@@ -1,1 +1,122 @@
-[{"name":"Realty Nepal","url":"https://www.realtynepal.com/"},{"name":"NepalSpace","url":"https://nepalspace.com/area/satdobato/"},{"name":"NiceHomes","url":"https://nicehomes.com.np/rent/?location=Lalitpur"},{"name":"Gharghaderi","url":"https://www.gharghaderi.com/offices-for-rent/"},{"name":"Basobaas","url":"https://basobaas.com/for-rent"},{"name":"Khojdeu","url":"https://khojdeu.com/"},{"name":"Nepal Niwas","url":"https://nepalniwas.com/properties/nepal/office-space-for-rent"},{"name":"Ghar Bhada","url":"https://ghar-bhada.com/rent/lalitpur/shop"},{"name":"Leaf Property Hub","url":"https://leafpropertyhub.com/"},{"name":"Hamrobazar","url":"https://hamrobazaar.com/category/06B8B8E6-4CDE-4D79-AE65-38B8BAA9FF17"}]
+[
+  {
+    "name": "Realty Nepal",
+    "url": "https://www.realtynepal.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "NepalSpace",
+    "url": "https://nepalspace.com/area/satdobato/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "NiceHomes",
+    "url": "https://nicehomes.com.np/rent/?location=Lalitpur",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Gharghaderi",
+    "url": "https://www.gharghaderi.com/offices-for-rent/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Basobaas",
+    "url": "https://basobaas.com/for-rent",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Khojdeu",
+    "url": "https://khojdeu.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Nepal Niwas",
+    "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Ghar Bhada",
+    "url": "https://ghar-bhada.com/rent/lalitpur/shop",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Leaf Property Hub",
+    "url": "https://leafpropertyhub.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Hamrobazar",
+    "url": "https://hamrobazaar.com/category/06B8B8E6-4CDE-4D79-AE65-38B8BAA9FF17",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "CharKilla",
+    "url": "https://www.charkilla.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "SastoRent",
+    "url": "https://sastorent.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Property Door Key",
+    "url": "https://propertydoorkey.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Nepal Real Estate Solution",
+    "url": "https://realestateinnepal.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Everest Realty",
+    "url": "https://everestrealty.com.np/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Tiger Nivas",
+    "url": "https://tigernivas.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Office Space Nepal",
+    "url": "https://www.officespacenepal.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Rental Nepal",
+    "url": "https://www.rentalnepal.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Nawa Niwas",
+    "url": "https://www.nawaniwas.com/rentals/lalitpur/commercial",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  },
+  {
+    "name": "Property Karobar",
+    "url": "https://www.propertykarobar.com/",
+    "photo_reuse": false,
+    "fetch_enabled": true
+  }
+]
