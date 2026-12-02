@@ -1,6 +1,7 @@
 {
   "properties": [
     {
+      "posted_time": "2026-11-24T16:29:32+00:00",
       "id": "cd9775ba8ce2dbb7fce1",
       "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-pulchowk-11898998",
       "title": "Office space in Lalitpur",
@@ -16,16 +17,458 @@
       "date_reported": "2026-11-24T16:29:32Z",
       "date_observed": "2026-12-02",
       "firstSeen": "2026-12-02T07:51:38.011685+00:00",
-      "lastSeen": "2026-12-02T07:51:38.011685+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
       "prices": [
         {
           "date": "2026-12-02T07:51:38.011685+00:00",
           "rent": 142000
         }
       ]
+    },
+    {
+      "posted_time": "2026-11-22T09:42:58.369000+00:00",
+      "id": "3f92d73eb24a6cbcf79c",
+      "url": "https://www.nawaniwas.com/listing/office-for-rent-kumaripati-lalitpur-cmwrnfc5d000708lc1pzcir69",
+      "title": "Office space in Kumaripati",
+      "area": "Kumaripati",
+      "source": "Nawa Niwas",
+      "rent": 50000,
+      "rooms": 4,
+      "distance": null,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-11-22",
+      "posted_latest": "2026-11-22",
+      "date_reported": "2026-11-22T09:42:58.369Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 50000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-11-19T15:45:30.014000+00:00",
+      "id": "fe4803e84e1bd6de7194",
+      "url": "https://www.nawaniwas.com/listing/office-for-rent-lalitpur-3-lalitpur-cmwnq1ztq001c08l3iwb6cxsr",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Nawa Niwas",
+      "rent": 9500,
+      "rooms": null,
+      "distance": null,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-11-19",
+      "posted_latest": "2026-11-19",
+      "date_reported": "2026-11-19T15:45:30.014Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 9500
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-11-19T15:14:24.338000+00:00",
+      "id": "bb607a84ef84fbc7d770",
+      "url": "https://www.nawaniwas.com/listing/office-for-rent-jhamsikhel-chowk-lalitpur-cmwnoy09e000408l33bz3xfli",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Nawa Niwas",
+      "rent": 32000,
+      "rooms": null,
+      "distance": null,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-11-19",
+      "posted_latest": "2026-11-19",
+      "date_reported": "2026-11-19T15:14:24.338Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 32000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-11-17T11:04:03.872000+00:00",
+      "id": "0988aa1ed0af4060e444",
+      "url": "https://www.nawaniwas.com/listing/office-for-rent-sanepa-lalitpur-cmwkl4d28000707jpjaksiwab",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Nawa Niwas",
+      "rent": 85000,
+      "rooms": null,
+      "distance": null,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-11-17",
+      "posted_latest": "2026-11-17",
+      "date_reported": "2026-11-17T11:04:03.872Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 85000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-10-29T10:50:59.575000+00:00",
+      "id": "bb0b25b423496c276929",
+      "url": "https://www.nawaniwas.com/listing/office-for-rent-sanepa-marg-lalitpur-cmvtfad87000f08k0xc3blgkk",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Nawa Niwas",
+      "rent": 18000,
+      "rooms": null,
+      "distance": null,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-10-29",
+      "posted_latest": "2026-10-29",
+      "date_reported": "2026-10-29T10:50:59.575Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 18000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-10-10T17:24:23.348000+00:00",
+      "id": "d1af162efb3c71d2d308",
+      "url": "https://www.nawaniwas.com/listing/office-for-rent-ekantakuna-lalitpur-cmv2nz3ck000606l5tv064xsj",
+      "title": "Office space in Ekantakuna",
+      "area": "Ekantakuna",
+      "source": "Nawa Niwas",
+      "rent": 25500,
+      "rooms": null,
+      "distance": null,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-10-10",
+      "posted_latest": "2026-10-10",
+      "date_reported": "2026-10-10T17:24:23.348Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 25500
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-10-03T08:02:59.795640+00:00",
+      "id": "5396d16464b316f4a21f",
+      "url": "https://ghar-bhada.com/property/1-large-commercial-hall-with-kitchen-for-rent-in-bagdol-841819",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 55000,
+      "rooms": null,
+      "distance": 2.46,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-10-03",
+      "posted_latest": "2026-10-03",
+      "date_reported": "2026-10-03T08:02:59.795640Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 55000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-10-03T08:02:59.795360+00:00",
+      "id": "fd1a79bd229010eb5a93",
+      "url": "https://ghar-bhada.com/property/2-bhk-commercial-space-for-rent-in-balkumari-759629",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 25000,
+      "rooms": null,
+      "distance": 2.98,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-10-03",
+      "posted_latest": "2026-10-03",
+      "date_reported": "2026-10-03T08:02:59.795360Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 25000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-10-03T08:02:59.795124+00:00",
+      "id": "0cee267ca4e7f2a1d126",
+      "url": "https://ghar-bhada.com/property/4-bhk-commercial-space-for-rent-in-balkumari-631199",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 26000,
+      "rooms": null,
+      "distance": 2.98,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-10-03",
+      "posted_latest": "2026-10-03",
+      "date_reported": "2026-10-03T08:02:59.795124Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 26000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-09-17T00:00:00+00:00",
+      "id": "30d0d3f6edbbd5acc033",
+      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-patan-6680853",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 250000,
+      "rooms": null,
+      "distance": 2.14,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-09-17",
+      "posted_latest": "2026-09-17",
+      "date_reported": "2026-09-17T00:00:00Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 250000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-09-17T00:00:00+00:00",
+      "id": "836a1e01e5c78ae328d3",
+      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-kupandol-6671398",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 200000,
+      "rooms": null,
+      "distance": 2.97,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-09-17",
+      "posted_latest": "2026-09-17",
+      "date_reported": "2026-09-17T00:00:00Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 200000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-09-17T00:00:00+00:00",
+      "id": "b865f6b4db3f19afd939",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-pulchowk-6674548",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 675000,
+      "rooms": null,
+      "distance": 2.13,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-09-17",
+      "posted_latest": "2026-09-17",
+      "date_reported": "2026-09-17T00:00:00Z",
+      "date_observed": "2026-12-02",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-02T08:35:44.953243+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 675000
+        }
+      ]
     }
   ],
   "history": [
+    {
+      "date": "2026-12-02T08:35:44.953243+00:00",
+      "checked": 222,
+      "accepted": 13,
+      "new": 12,
+      "sources": [
+        {
+          "source": "Realty Nepal",
+          "status": "50 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "NepalSpace",
+          "status": "20 candidate links",
+          "pages": 8,
+          "errors": []
+        },
+        {
+          "source": "NiceHomes",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": [
+            "HTTPError: 403 Client Error: Forbidden for url: https://nicehomes.com.np/rent/?location=Lalitpur"
+          ]
+        },
+        {
+          "source": "Gharghaderi",
+          "status": "4 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Basobaas",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Khojdeu",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nepal Niwas",
+          "status": "19 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Ghar Bhada",
+          "status": "16 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Leaf Property Hub",
+          "status": "4 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Hamrobazar",
+          "status": "3 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "CharKilla",
+          "status": "38 candidate links",
+          "pages": 3,
+          "errors": []
+        },
+        {
+          "source": "SastoRent",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Property Door Key",
+          "status": "11 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nepal Real Estate Solution",
+          "status": "5 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Everest Realty",
+          "status": "4 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Tiger Nivas",
+          "status": "5 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Office Space Nepal",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": [
+            "ValueError: robots unavailable/disallowed"
+          ]
+        },
+        {
+          "source": "Rental Nepal",
+          "status": "20 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nawa Niwas",
+          "status": "12 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Property Karobar",
+          "status": "13 candidate links",
+          "pages": 1,
+          "errors": []
+        }
+      ],
+      "rejections": {
+        "publication_date_unknown": 75,
+        "office_use_unconfirmed": 36,
+        "location_unknown": 84,
+        "excluded_or_index": 12,
+        "outside_90_days": 1,
+        "missing_title": 1,
+        "fetch_error": 2
+      },
+      "discovered": 224
+    },
     {
       "date": "2026-12-02T07:51:38.011685+00:00",
       "checked": 39,
@@ -115,5 +558,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-02T07:51:38.011685+00:00"
+  "updated_at": "2026-12-02T08:35:44.953243+00:00"
 }
