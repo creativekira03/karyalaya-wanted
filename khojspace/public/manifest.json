@@ -1,1 +1,1 @@
-{"name":"कार्यालय Wanted","short_name":"कार्यालय Wanted","start_url":"./","scope":"./","display":"standalone","background_color":"#e2f4ff","theme_color":"#e2f4ff","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{"name": "Karyalaya Wanted", "short_name": "Karyalaya Wanted", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#e2f4ff", "theme_color": "#e2f4ff", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
