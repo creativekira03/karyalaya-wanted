@@ -5,14 +5,14 @@ from quality import *
 class QualityTests(unittest.TestCase):
     def setUp(self): self.now=date(2026,12,2)
     def test_boundary(self):
-        self.assertTrue(eligible(posting_window('2026-10-03',self.now),self.now))
-        self.assertFalse(eligible(posting_window('2026-10-02',self.now),self.now))
-        self.assertFalse(eligible(posting_window('2026-10-03',self.now),date(2026,12,3)))
+        self.assertTrue(eligible(posting_window('2026-09-03',self.now),self.now))
+        self.assertFalse(eligible(posting_window('2026-09-02',self.now),self.now))
+        self.assertFalse(eligible(posting_window('2026-09-03',self.now),date(2026,12,3)))
     def test_relative(self):
         w=posting_window('1 week ago',self.now)
         self.assertEqual(w,(date(2026,11,18),date(2026,11,25)))
         self.assertTrue(eligible(w,self.now))
-        self.assertFalse(eligible(posting_window('2 months ago',self.now),self.now))
+        self.assertFalse(eligible(posting_window('3 months ago',self.now),self.now))
     def test_unknown_date(self):
         self.assertFalse(eligible(posting_window(None,self.now),self.now))
         self.assertIsNone(posting_window('Last Update: 1 week ago',self.now))

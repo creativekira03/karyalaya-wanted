@@ -43,6 +43,12 @@ def posting_window(value, observed=None):
     except ValueError: pass
     s=re.sub(r'^(?:posted|published)(?: on)?\s*[:–-]?\s*','',s)
     s=re.sub(r'^(?:a|an)\s+(minute|hour|day|week|month|year)\s+ago$',r'1 \1 ago',s)
+    s=re.sub(r'(?<=\d)(st|nd|rd|th)\b','',s)
+    for fmt in ('%Y/%m/%d','%d/%m/%Y','%d-%m-%Y','%b %d %Y','%B %d %Y','%b %d, %Y','%B %d, %Y','%d %b %Y','%d %B %Y'):
+        try:
+            d=datetime.strptime(s,fmt).date()
+            return (d,d) if d<=observed else None
+        except ValueError:pass
     if s in ('today','just now'): return observed,observed
     if s=='yesterday': return observed-timedelta(days=1), observed-timedelta(days=1)
     m=re.fullmatch(r'(\d+)\s+(minute|hour|day|week|month|year)s?\s+ago',s)
@@ -59,9 +65,9 @@ def posting_window(value, observed=None):
     return observed-timedelta(days=hi),observed-timedelta(days=lo)
 
 def eligible(window, as_of=None):
-    """Conservative rolling window: uncertain dates must fit entirely within 60 days."""
+    """Conservative rolling window: uncertain dates must fit entirely within 90 days."""
     as_of=as_of or today()
-    return bool(window and as_of-timedelta(days=60)<=window[0]<=window[1]<=as_of)
+    return bool(window and as_of-timedelta(days=90)<=window[0]<=window[1]<=as_of)
 
 def matches(item, *, budget=None, rooms=None, radius=None, area=None, as_of=None):
     """Unknown values remain unknown; they cannot pass an explicit filter."""

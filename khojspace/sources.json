@@ -3,13 +3,22 @@
     "name": "Realty Nepal",
     "url": "https://www.realtynepal.com/",
     "photo_reuse": false,
-    "fetch_enabled": true
+    "fetch_enabled": true,
+    "search_urls": [
+      "https://www.realtynepal.com/property-type/office/",
+      "https://www.realtynepal.com/property-in-lalitpur-5/",
+      "https://www.realtynepal.com/property-type/flat-and-apartment/rent/"
+    ]
   },
   {
     "name": "NepalSpace",
     "url": "https://nepalspace.com/area/satdobato/",
     "photo_reuse": false,
-    "fetch_enabled": true
+    "fetch_enabled": true,
+    "search_urls": [
+      "https://nepalspace.com/listings/for-rent-office-space/",
+      "https://nepalspace.com/city/lalitpur/"
+    ]
   },
   {
     "name": "NiceHomes",
@@ -57,13 +66,26 @@
     "name": "Hamrobazar",
     "url": "https://hamrobazaar.com/category/06B8B8E6-4CDE-4D79-AE65-38B8BAA9FF17",
     "photo_reuse": false,
-    "fetch_enabled": true
+    "fetch_enabled": true,
+    "seed_urls": [
+      "https://hamrobazaar.com/detail/for-rent-office-space/office-space-satdobato-in-jy-ur/BE2DE05E-ACAD-4B65-9B11-FA413BD4F791",
+      "https://hamrobazaar.com/detail/for-rent-office-space/prime-office-space-rent-satdobato-lalitpur-in-go-ur/A7C798F6-58F8-4E25-B3AE-47286F20B666",
+      "https://hamrobazaar.com/detail/for-rent-office-space/office-space-rent-satdobato-in-satdobato-youth-club-lalitpur-15-lalitpur/238CD5DA-0B17-430C-0E0D-9AFB78E22EE0"
+    ]
   },
   {
     "name": "CharKilla",
     "url": "https://www.charkilla.com/",
     "photo_reuse": false,
-    "fetch_enabled": true
+    "fetch_enabled": true,
+    "search_urls": [
+      "https://www.charkilla.com/commercial-for-rent/lalitpur",
+      "https://www.charkilla.com/commercial-for-rent?page=2"
+    ],
+    "seed_urls": [
+      "https://www.charkilla.com/properties/commercial-space-for-rent-in-satdobato-lalitpur-CK-6337",
+      "https://www.charkilla.com/properties/commercial-space-for-rent-in-mahalaxmisthan-lalitpur-CK-2333"
+    ]
   },
   {
     "name": "SastoRent",
@@ -105,7 +127,10 @@
     "name": "Rental Nepal",
     "url": "https://www.rentalnepal.com/",
     "photo_reuse": false,
-    "fetch_enabled": true
+    "fetch_enabled": true,
+    "seed_urls": [
+      "https://www.rentalnepal.com/property/office-space-for-rent-in-satdobato-lalitpur-12806"
+    ]
   },
   {
     "name": "Nawa Niwas",

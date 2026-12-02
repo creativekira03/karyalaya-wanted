@@ -17,7 +17,7 @@ class CollectorTests(unittest.TestCase):
     def test_photo_permission(self):
         p=extract(self.page(),self.url,dict(self.source,photo_reuse=True),self.now)
         self.assertEqual(p['images'],['https://example.com/actual-office.jpg'])
-    def test_old(self):self.assertIsNone(extract(self.page(node=dict(self.schema,datePosted='2026-09-30')),self.url,self.source,self.now))
+    def test_old(self):self.assertIsNone(extract(self.page(node=dict(self.schema,datePosted='2026-09-02')),self.url,self.source,self.now))
     def test_unknown_date(self):
         n=dict(self.schema);del n['datePosted'];n['dateModified']='2026-12-01';self.assertIsNone(extract(self.page(node=n),self.url,self.source,self.now))
     def test_no_general_residential(self):

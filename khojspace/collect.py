@@ -2,15 +2,17 @@
 Run only against sources whose terms permit your intended use. Images disabled until permission verified.
 """
 import os,json,re,time,datetime,ipaddress,socket,hashlib,urllib.robotparser
+from collections import Counter, deque
 from pathlib import Path
 from urllib.parse import urlsplit,urljoin
-from datetime import date,timedelta
+from datetime import date,timedelta,datetime as DT
+from quality import TZ
 import requests
 from bs4 import BeautifulSoup
 from quality import canonical_url,posting_window,eligible,distance_km,today
 ROOT=Path(__file__).resolve().parent
-OUT=ROOT/'public/data.json'; STATE=ROOT/'state.json'; UA='KaryalayaWantedBot/2.5'
-AREAS={'Satdobato':r'sat\s*dobato|सातदोबाटो','Talchhikhel':r'talch+h?ikhel|ताल्छिखेल','Khumaltar':r'khumaltar|खुमलटार','Mahalaxmisthan':r'maha\s*la[xk]shmi\s*sthan|महालक्ष्मीस्थान','Lagankhel':r'lagankhel|लगनखेल','Hattiban':r'hattiban|हात्तीवन','Gwarko':r'gwarko|ग्वार्को','Kumaripati':r'kumaripati|कुमारीपाटी','Sinchahiti':r'sinchahiti|sinchahity|सिँचाहिटी','Tutepani':r'tutepani|टुटेपानी','Ekantakuna':r'ekantakuna|एकान्तकुना','Lalitpur':r'lalitpur|patan|ललितपुर|पाटन'}
+OUT=ROOT/'public/data.json'; STATE=ROOT/'state.json'; UA='KaryalayaWantedBot/2.6'
+AREAS={'Satdobato':r'sat\s*a?dobato|सातदोबाटो','Talchhikhel':r'talch+h?ikhel|ताल्छिखेल','Khumaltar':r'khumaltar|खुमलटार','Mahalaxmisthan':r'maha\s*la[xk]shmi\s*sthan|महालक्ष्मीस्थान','Lagankhel':r'lagankhel|लगनखेल','Hattiban':r'hattiban|हात्तीवन','Gwarko':r'gwarko|ग्वार्को','Kumaripati':r'kumaripati|कुमारीपाटी','Sinchahiti':r'sinchahiti|sinchahity|सिँचाहिटी','Tutepani':r'tutepani|टुटेपानी','Ekantakuna':r'ekantakuna|एकान्तकुना','Dhapakhel':r'dhapakhel|धापाखेल','Dholahiti':r'dholahiti|ढोलाहिटी','Bhanimandal':r'bhani\s*mandal|भनिमण्डल','Lalitpur':r'lalitpur|patan|ललितपुर|पाटन'}
 RENT=r'\brent(?:al)?\b|\blease\b|भाडा|bhada'; OFFICE=r'\boffice\b|\bcommercial\b|अफिस|कार्यालय'; HOME=r'\bflat\b|\bapartment\b|\bhouse\b|फ्ल्याट|घर|कोठा'; EXCLUDE=r'\bfor sale\b|\bsold\b|\brented out\b|\bwarehouse\b|\bgodown\b|\bshutter\b|\bshop\b|\bland for\b|\bhostel\b|\broommate\b'
 SESSION=requests.Session(); SESSION.headers.update({'User-Agent':UA}); ROBOTS={}; LAST={}
 
@@ -100,46 +102,55 @@ def num(v):
 def phones_from(text):
     return list(dict.fromkeys(re.sub(r'\D','',m) for m in re.findall(r'(?:\+?977[ -]?)?((?:9[678]\d)[ -]?\d{3}[ -]?\d{4})\b',text or '')))[:3]
 
-def extract(soup,u,source,observed):
+def extract(soup,u,source,observed,diagnostics=None):
+    def reject(reason):
+        if diagnostics is not None: diagnostics.append(reason)
+        return None
     h1=text_of(soup.find('h1')); path=urlsplit(u).path
-    if not h1 or not detail_hint(u,h1) and not (re.search(RENT,h1,re.I) and re.search(OFFICE+'|'+HOME,h1,re.I)):return None
-    if re.search(EXCLUDE,h1,re.I) or re.search(r'\b(properties|listings|results)\b',h1,re.I):return None
+    if not h1:return reject('missing_title')
+    if re.search(EXCLUDE,h1,re.I) or re.search(r'\b(properties|listings|results)\b',h1,re.I):return reject('excluded_or_index')
     allnodes=schema(soup)
     prop=next((n for n in allnodes if kind(n)&{'RealEstateListing','Residence','Apartment','House','SingleFamilyResidence','Accommodation','Product','Place'} and (n.get('address') or n.get('offers') or n.get('description'))),{})
     listing=next((n for n in allnodes if 'RealEstateListing' in kind(n)),{})
     # Only property/detail descriptions; never entire webpage/footer text.
     desc=prop.get('description') or listing.get('description') or ''
     if not isinstance(desc,str):desc=''
-    section=soup.select_one('.property-description,.listing-description,.description-content,[itemprop="description"],.property-detail,.property-details,.listing-detail,.listing-details,article .description')
+    section=soup.select_one('.property-description,.listing-description,.description-content,[itemprop="description"],.property-detail,.property-details,.listing-detail,.listing-details,article .description,.property_description,.property-content,.property-overview,.property-info,.ad-description,.product-description,.detail-description,.wpestate_property_description,.property_detail')
     if section:
         sec=BeautifulSoup(str(section),'html.parser')
         for tag in sec.select('nav,header,footer,aside,script,style,.related,.similar,.agent,.agency,.contact'):tag.decompose()
         desc+=' '+text_of(sec)
+    if not desc:desc=attr(soup,'meta[property="og:description"]') or ''
     desc=BeautifulSoup(desc,'html.parser').get_text(' ',strip=True)[:12000]
     address=prop.get('address') or listing.get('address') or ''
     if isinstance(address,dict):address=' '.join(str(address.get(k,'')) for k in ('streetAddress','addressLocality','addressRegion'))
     if not isinstance(address,str):address=''
-    loc_el=soup.select_one('[itemprop="address"],.property-address,.listing-address,.property-location,.listing-location')
-    loc=' '.join([h1,address,text_of(loc_el)])
+    loc_el=soup.select_one('[itemprop="address"],.property-address,.listing-address,.property-location,.listing-location,.property_address,.property-location-address,.property_address_detail,h1 + h4')
+    loc=' '.join([h1,address,text_of(loc_el),path.replace('-',' ')])
     area=area_of(loc) or area_of(desc[:1000])
-    if not area:return None
+    if not area:return reject('location_unknown')
     # Office-suitable flats/houses require explicit office-use evidence.
-    if not re.search(OFFICE,h1+' '+desc,re.I):return None
-    if re.search(r'\b(rented out|no longer available|already rented)\b',desc,re.I):return None
+    if not re.search(RENT,h1+' '+desc+' '+path.replace('-',' '),re.I):return reject('rental_unconfirmed')
+    if not re.search(OFFICE+r'|\bworkspace\b|\bprofessional space\b|\bconsultancy\b|\boffices\b',h1+' '+desc+' '+path.replace('-',' '),re.I):return reject('office_use_unconfirmed')
+    if re.search(r'\b(rented out|no longer available|already rented|marked rented)\b',desc,re.I):return reject('unavailable')
     # Publication date only, not modified/crawled/date of discovery.
     posted=listing.get('datePosted') or listing.get('datePublished') or prop.get('datePosted') or prop.get('datePublished') or attr(soup,'meta[property="article:published_time"]') or attr(soup,'meta[itemprop="datePublished"]')
     if not posted:
         date_el=soup.select_one('[itemprop="datePosted"], [itemprop="datePublished"], .posted-date,.listing-date,.date-posted,.published-date')
         if date_el:posted=date_el.get('datetime') or date_el.get('content') or text_of(date_el)
     if not posted:
-        # Explicit Posted labels in scoped main/article only; exclude recommendations.
-        main=soup.select_one('main,article')
-        if main:
-            for el in main.find_all(string=re.compile(r'^\s*(?:Posted(?: on)?|Published(?: on)?)\s*[:\-]?\s*(?:\d|today|yesterday|just now)',re.I)):
-                m=re.search(r'(?:Posted(?: on)?|Published(?: on)?)\s*[:\-]?\s*(\d{4}-\d\d-\d\d|\d+\s+(?:minute|hour|day|week|month|year)s?\s+ago|today|yesterday|just now)',str(el),re.I)
-                if m:posted=m.group(1);break
+        # Date labels can be split over sibling elements. Exclude unrelated sections.
+        main=soup.select_one('main,article,.property-detail,.listing-detail,.product-detail') or soup.body or soup
+        scoped=BeautifulSoup(str(main),'html.parser')
+        for tag in scoped.select('nav,header,footer,aside,script,style,.related,.similar,.recommendations,.comments'):tag.decompose()
+        text=text_of(scoped)
+        m=re.search(r'\b(?:Posted(?: on| at)?|Published(?: on| at)?|Listed on|Date posted|Date added)\s*[:–-]?\s*(.{1,55})',text,re.I)
+        if m:
+            tail=m[1]; match=re.match(r'(?:\d{4}[-/]\d{1,2}[-/]\d{1,2}|\d{1,2}[-/]\d{1,2}[-/]\d{4}|[A-Za-z]{3,9}\s+\d{1,2}(?:st|nd|rd|th)?[,]?\s+\d{4}|\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}[,]?\s+\d{4}|(?:\d+|an?)\s+(?:minute|hour|day|week|month|year)s?\s+ago|today|yesterday|just now)',tail,re.I)
+            if match:posted=match[0]
     window=posting_window(posted,observed)
-    if not eligible(window,observed):return None
+    if not window:return reject('publication_date_unknown')
+    if not eligible(window,observed):return reject('outside_90_days')
     offers=prop.get('offers') or listing.get('offers') or {};offers=offers[0] if isinstance(offers,list) and offers else offers
     if not isinstance(offers,dict):offers={}
     price=None
@@ -152,8 +163,8 @@ def extract(soup,u,source,observed):
         m=re.search(r'\b(\d{1,2})\s*(?:rooms?|कोठा)\b',h1+' '+desc,re.I);rooms=num(m[1]) if m else None
     if rooms and rooms>100:rooms=None
     geo=prop.get('geo') or {};distance=distance_km(geo.get('latitude'),geo.get('longitude')) if isinstance(geo,dict) else None
-    if distance is not None and distance>5:return None
-    if area=='Lalitpur' and distance is None:return None
+    if distance is not None and distance>5:return reject('outside_5km')
+    # Broad Lalitpur-only matches remain unverified and cannot pass a radius filter.
     # Only advertiser-marked contact in property description. Never page-wide tel links.
     phones=[]
     for m in re.finditer(r'(?:contact|call|phone|whatsapp|viber|सम्पर्क|मोबाइल)\s*[:\-]?\s*([^\n]{0,65})',desc,re.I):phones+=phones_from(m[1])
@@ -169,70 +180,90 @@ def extract(soup,u,source,observed):
                     img=urljoin(u,img)
                     if urlsplit(img).scheme=='https' and not re.search(r'logo|avatar|icon|banner|placeholder|default',img,re.I):images.append(img)
     url=canonical_url(u)
-    if not url:return None
-    return dict(id=hashlib.sha256(url.encode()).hexdigest()[:20],url=url,title='Office space in '+area,area=area,source=source['name'],rent=price,rooms=rooms,distance=round(distance,2) if distance is not None else None,phones=phones,images=list(dict.fromkeys(images))[:8],posted_earliest=window[0].isoformat(),posted_latest=window[1].isoformat(),date_reported=str(posted),date_observed=observed.isoformat())
+    if not url:return reject('invalid_url')
+    posted_time=None
+    try:
+        if 'T' in str(posted):
+            dt=DT.fromisoformat(str(posted).replace('Z','+00:00')); posted_time=(dt if dt.tzinfo else dt.replace(tzinfo=TZ)).isoformat()
+            if DT.fromisoformat(posted_time)>DT.now(TZ): posted_time=None
+    except ValueError: pass
+    return dict(posted_time=posted_time,id=hashlib.sha256(url.encode()).hexdigest()[:20],url=url,title='Office space in '+area,area=area,source=source['name'],rent=price,rooms=rooms,distance=round(distance,2) if distance is not None else None,phones=phones,images=list(dict.fromkeys(images))[:8],posted_earliest=window[0].isoformat(),posted_latest=window[1].isoformat(),date_reported=str(posted),date_observed=observed.isoformat())
 
 def main():
     observed=today();stamp=datetime.datetime.now(datetime.timezone.utc).isoformat();state=load(STATE,{});previous=load(OUT,{'properties':[],'history':[]});sources=load(ROOT/'sources.json',[])
     allowed={host(s['url']):s for s in sources if s.get('fetch_enabled')};old={x['url']:x for x in previous.get('properties',[]) if x.get('posted_earliest') and x.get('posted_latest') and x.get('url')}
     # Ignore legacy data lacking publication evidence.
-    props={u:x for u,x in old.items() if eligible((date.fromisoformat(x['posted_earliest']),date.fromisoformat(x['posted_latest'])),observed)}
-    candidates={};statuses=[]
-    # Direct crawling only enabled sources, with bounded detail-page budget.
-    deadline=time.monotonic()+420
-    for h,source in allowed.items():
-        if time.monotonic()>deadline:break
-        count=0
+    props={}
+    for u,x in old.items():
         try:
-            soup,final=get(source['url'],allowed)
-            if soup:
+            if eligible((date.fromisoformat(x['posted_earliest']),date.fromisoformat(x['posted_latest'])),observed): props[u]=x
+        except (ValueError,TypeError,KeyError): continue
+    candidates={};statuses=[];groups={}; reasons=Counter(); diagnostics=[]
+    # Bounded discovery, per-source queues and round-robin fairness.
+    deadline=time.monotonic()+2100
+    for h,source in allowed.items():
+        group={}; pages=deque([*source.get('search_urls',[]),source['url']]); visited=set(); errors=[]
+        while pages and len(visited)<8 and len(group)<50 and time.monotonic()<deadline-300:
+            page=pages.popleft()
+            if page in visited:continue
+            visited.add(page)
+            try:
+                soup,final=get(page,allowed)
+                if not soup:continue
                 for a in soup.select('a[href]'):
                     u=canonical_url(urljoin(final,a['href']))
-                    if u and host(u)==h and u.startswith('https://') and detail_hint(u,text_of(a)):
-                        candidates.setdefault(u,source);count+=1
-                        if count>=6:break
-            statuses.append({'source':source['name'],'status':f'{count} candidate links'})
-        except Exception as e:statuses.append({'source':source['name'],'status':type(e).__name__})
+                    if not u or host(u)!=h or not u.startswith('https://'):continue
+                    path=urlsplit(u).path; label=text_of(a); joined=(label+' '+path.replace('-',' '))
+                    if detail_hint(u,label) or (re.search(r'/(?:property|properties|detail|listing|ad)/[^/]+',path,re.I) and re.search(OFFICE+'|'+HOME,joined,re.I) and not re.search(EXCLUDE,joined,re.I)):
+                        if u not in group and len(group)<50:group[u]=source
+                    elif (a.get('rel') and 'next' in a.get('rel')) or re.search(r'/page/\d+/?$|[?&]page=\d+',u,re.I):
+                        if u not in visited and len(pages)<20:pages.append(u)
+            except Exception as e:errors.append(type(e).__name__+': '+str(e)[:120])
+        for u in source.get('seed_urls',[]):
+            if host(u)==h and u.startswith('https://'): group.setdefault(u,source)
+        groups[h]=deque(group.items())
+        statuses.append({'source':source['name'],'status':f'{len(group)} candidate links','pages':len(visited),'errors':errors[:8]})
+    # Prioritize known listings for revalidation, then rotate source queues.
     for u in list(props):
         if host(u) in allowed:candidates.setdefault(u,allowed[host(u)])
+    while any(groups.values()) and len(candidates)<500:
+        for q in groups.values():
+            if q and len(candidates)<500:
+                u,source=q.popleft();candidates.setdefault(u,source)
     alerts=[];checked=0;accepted=0
-    for u,source in list(candidates.items())[:55]:
+    for u,source in list(candidates.items())[:500]:
         if time.monotonic()>deadline:break
         try:
             soup,final=get(u,allowed);checked+=1
             if soup is None:props.pop(u,None);continue
-            item=extract(soup,final,source,observed)
+            why=[];item=extract(soup,final,source,observed,why)
             if not item:
-                # A previously accepted listing that now fails validation is withdrawn.
-                props.pop(u,None)
+                reason=why[0] if why else "unclassified";reasons[reason]+=1
+                diagnostics.append({"source":source["name"],"url":u,"reason":reason})
+                # Keep previously validated records on transient extraction failures.
+                if reason in {'unavailable','outside_90_days','outside_5km'}: props.pop(u,None)
                 continue
             key=item['url'];prev=old.get(key) or old.get(u)
             if prev:
                 # Never rejuvenate an old date merely by a repeated relative date label.
                 item['posted_earliest']=min(prev['posted_earliest'],item['posted_earliest']);item['posted_latest']=min(prev['posted_latest'],item['posted_latest'])
             if not eligible((date.fromisoformat(item['posted_earliest']),date.fromisoformat(item['posted_latest'])),observed):props.pop(key,None);continue
+            if prev and prev.get('posted_time'): item['posted_time']=prev['posted_time']
             item['firstSeen']=prev.get('firstSeen',stamp) if prev else stamp;item['lastSeen']=stamp
             prices=list(prev.get('prices',[])) if prev else []
             if item['rent'] is not None and (not prices or prices[-1]['rent']!=item['rent']):prices.append({'date':stamp,'rent':item['rent']})
             item['prices']=prices[-30:];props[key]=item;accepted+=1
             if not prev:alerts.append(item)
-        except Exception as e:print('Detail skipped:',type(e).__name__)
+        except Exception as e:
+            reasons['fetch_error']+=1;diagnostics.append({'source':source['name'],'url':u,'reason':'fetch_error','detail':type(e).__name__});print('Detail skipped:',type(e).__name__)
     # Deduplicate identical known price/area/rooms/advertiser, only if all are known.
     seen=set();clean=[]
-    for x in sorted(props.values(),key=lambda x:x['posted_latest'],reverse=True):
+    for x in sorted(props.values(),key=lambda x:(x['posted_latest'], x.get('posted_time') or '', x['url']),reverse=True):
         sig=(x['area'],x['rent'],x['rooms'],tuple(x['phones']),tuple(x.get('images',[])))
         if all(sig) and sig in seen:continue
         if all(sig):seen.add(sig)
         clean.append(x)
-    history=([{'date':stamp,'checked':checked,'accepted':accepted,'new':len(alerts),'sources':statuses}]+previous.get('history',[]))[:40]
-    write(OUT,{'properties':clean,'history':history,'updated_at':stamp});write(STATE,{})
-    print(f'Checked {checked}; accepted {accepted}; published {len(clean)}')
-    token=os.getenv('TELEGRAM_TOKEN');chat=os.getenv('TELEGRAM_CHAT_ID')
-    if token and chat:
-        for x in alerts[:15]:
-            if x['distance'] is not None and x['distance']>2:continue
-            if x['rooms'] is not None and x['rooms']<3:continue
-            msg=f"{x['title']}\nRent: {x['rent'] or 'On request'}\nRooms: {x['rooms'] or 'Not specified'}\nDistance: {str(x['distance'])+' km' if x['distance'] is not None else 'Not verified'}\nContact: {', '.join(x['phones']) or 'Original listing'}\n{x['url']}"
-            try:requests.post('https://api.telegram.org/bot'+token+'/sendMessage',json={'chat_id':chat,'text':msg},timeout=10).raise_for_status()
-            except Exception:print('Telegram delivery failed')
+    history=([{'date':stamp,'checked':checked,'accepted':accepted,'new':len(alerts),'sources':statuses,'rejections':dict(reasons),'discovered':len(candidates)}]+previous.get('history',[]))[:40]
+    write(OUT,{'properties':clean,'history':history,'updated_at':stamp});write(STATE,{'last_run':stamp,'rejections':dict(reasons),'details':diagnostics[:500],'sources':statuses})
+    print(f'Checked {checked}; accepted {accepted}; published {len(clean)}; discovered {len(candidates)}');print('Rejection summary:',dict(reasons))
 if __name__=='__main__':main()
