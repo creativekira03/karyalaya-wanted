@@ -1,13 +1,12 @@
 {
-  "last_run": "2026-12-02T08:35:44.953243+00:00",
+  "last_run": "2026-12-02T12:21:04.227889+00:00",
   "rejections": {
     "publication_date_unknown": 75,
     "office_use_unconfirmed": 36,
-    "location_unknown": 84,
+    "location_unknown": 89,
     "excluded_or_index": 12,
     "outside_90_days": 1,
-    "missing_title": 1,
-    "fetch_error": 2
+    "missing_title": 1
   },
   "details": [
     {
@@ -212,7 +211,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-sunsari-9910c0da",
+      "url": "https://tigernivas.com/properties/house-morang-c1915723",
       "reason": "excluded_or_index"
     },
     {
@@ -277,7 +276,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "url": "https://tigernivas.com/properties/house-rupandehi-29bc6ac2",
       "reason": "location_unknown"
     },
     {
@@ -322,7 +321,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "url": "https://tigernivas.com/properties/house-bara-4e738753",
       "reason": "location_unknown"
     },
     {
@@ -358,6 +357,11 @@
     {
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-kalopul-2",
+      "reason": "location_unknown"
+    },
+    {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/2bhk-apartment-for-rent-at-bijeshwori-kathmandu-8f31b213",
       "reason": "location_unknown"
     },
     {
@@ -401,6 +405,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/commercial-property-for-rent-14329",
       "reason": "location_unknown"
@@ -439,6 +448,11 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-imadol",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -673,8 +687,7 @@
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-tripureshwor-14261",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -709,8 +722,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/house-for-rent-in-gairidhara-kathmandu",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "location_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -1163,7 +1175,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "5 candidate links",
+      "status": "8 candidate links",
       "pages": 1,
       "errors": []
     },
