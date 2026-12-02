@@ -1,13 +1,12 @@
 {
-  "last_run": "2026-12-02T20:08:34.986806+00:00",
+  "last_run": "2026-12-02T22:08:27.464576+00:00",
   "rejections": {
-    "publication_date_unknown": 74,
-    "office_use_unconfirmed": 38,
-    "location_unknown": 87,
-    "excluded_or_index": 12,
+    "publication_date_unknown": 75,
+    "office_use_unconfirmed": 36,
+    "location_unknown": 89,
+    "excluded_or_index": 13,
     "outside_90_days": 1,
-    "missing_title": 1,
-    "fetch_error": 3
+    "missing_title": 1
   },
   "details": [
     {
@@ -52,7 +51,7 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/house-for-rent-bhimsen-gola",
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-new-baneshwor-12",
       "reason": "location_unknown"
     },
     {
@@ -127,8 +126,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/house-for-rent-bhaisepati",
-      "reason": "office_use_unconfirmed"
+      "url": "https://propertydoorkey.com/property/house-for-rent-thasikhel",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Real Estate Solution",
@@ -197,7 +196,7 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-baluwatar-2",
+      "url": "https://propertydoorkey.com/property/house-for-rent-babarmahal",
       "reason": "location_unknown"
     },
     {
@@ -262,7 +261,7 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/3bhk-apartment-for-rent-tokha",
+      "url": "https://propertydoorkey.com/property/house-for-rent-kageshwori-manohara",
       "reason": "location_unknown"
     },
     {
@@ -278,8 +277,7 @@
     {
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/house-morang-c1915723",
-      "reason": "fetch_error",
-      "detail": "ReadTimeout"
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -318,8 +316,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/3bhk-house-for-rent-bhaisepati",
-      "reason": "office_use_unconfirmed"
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-kalopul-3",
+      "reason": "location_unknown"
     },
     {
       "source": "Nepal Real Estate Solution",
@@ -363,8 +361,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/3bhk-apartment-for-rent-sanepa-2",
-      "reason": "office_use_unconfirmed"
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-kalopul-2",
+      "reason": "location_unknown"
     },
     {
       "source": "Tiger Nivas",
@@ -389,8 +387,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/38000-sq-ft-commercial-space-on-rent",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -404,12 +401,12 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-building-for-rent-baluwatar",
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-baluwatar-3",
       "reason": "location_unknown"
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
       "reason": "location_unknown"
     },
     {
@@ -444,12 +441,12 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-jawlakhel-2",
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-imadol",
       "reason": "publication_date_unknown"
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
       "reason": "location_unknown"
     },
     {
@@ -465,8 +462,7 @@
     {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/furnished-apartment-for-rent-in-jwagal-lalitpur",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -495,8 +491,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-bhaisepati",
-      "reason": "publication_date_unknown"
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-mid-baneshwor-4",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -535,8 +531,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-baluwatar",
-      "reason": "location_unknown"
+      "url": "https://propertydoorkey.com/property/whole-commercial-b-uilding-for-rent-sankhamul",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -570,8 +566,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-patan",
-      "reason": "publication_date_unknown"
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-sankhamul-3",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -607,11 +603,6 @@
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-manbhawan-lalitpur-2350-sqft-office-space-BA-C-519",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-anamnagar-4",
-      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -1171,7 +1162,7 @@
     },
     {
       "source": "Property Door Key",
-      "status": "12 candidate links",
+      "status": "11 candidate links",
       "pages": 1,
       "errors": []
     },
