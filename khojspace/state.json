@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-03T14:30:31.584439+00:00",
+  "last_run": "2026-12-03T18:11:25.635179+00:00",
   "rejections": {
-    "publication_date_unknown": 75,
-    "office_use_unconfirmed": 37,
+    "publication_date_unknown": 70,
+    "office_use_unconfirmed": 36,
     "location_unknown": 89,
     "excluded_or_index": 12,
     "outside_90_days": 1,
-    "missing_title": 1
+    "missing_title": 1,
+    "fetch_error": 2
   },
   "details": [
     {
@@ -18,11 +19,6 @@
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/3bhk-apartment-for-rent-in-jawalakhel",
       "reason": "office_use_unconfirmed"
-    },
-    {
-      "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9966-house-for-rent-in-patan-lalitpur",
-      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -87,11 +83,6 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/1100-sq-ft-ground-floor-for-rent-in-chakupat-lalitpur",
-      "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9963-Commercial-Space-For-Rent-At-Pulchowk-Lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -165,11 +156,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9961-29000-Sq.Ft-Building-For-Rent-At-Pulchowk-Lalitpur",
-      "reason": "publication_date_unknown"
-    },
-    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/bhaktapur/office-space-for-rent",
       "reason": "location_unknown"
@@ -211,8 +197,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/commercial-morang-32bf7aa4",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/land-morang-c776db9c",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -233,11 +219,6 @@
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/20000-sq-ft-commercial-space-for-rent-2",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9960-2000-Sq.Ft-Office-Space-For-Rent-At-Kupandol-Lalitpur",
-      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -276,8 +257,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-dhanusha-d98d3d20",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/commercial-morang-32bf7aa4",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -321,7 +302,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/5-aana-house-for-sell-in-boudha-nayabasti-10dde906",
+      "url": "https://tigernivas.com/properties/house-dhanusha-d98d3d20",
       "reason": "location_unknown"
     },
     {
@@ -366,7 +347,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-rupandehi-3d5062d1",
+      "url": "https://tigernivas.com/properties/5-aana-house-for-sell-in-boudha-nayabasti-10dde906",
       "reason": "location_unknown"
     },
     {
@@ -387,7 +368,8 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/38000-sq-ft-commercial-space-on-rent",
-      "reason": "publication_date_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Nepal Niwas",
@@ -682,7 +664,8 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/4-bhk-colony-house-for-rent-14311",
-      "reason": "office_use_unconfirmed"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Nawa Niwas",
@@ -1108,9 +1091,11 @@
     },
     {
       "source": "Gharghaderi",
-      "status": "4 candidate links",
+      "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ReadTimeout: HTTPSConnectionPool(host='www.gharghaderi.com', port=443): Read timed out. (read timeout=12)"
+      ]
     },
     {
       "source": "Basobaas",
