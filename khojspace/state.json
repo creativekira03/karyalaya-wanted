@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-03T06:36:29.377951+00:00",
+  "last_run": "2026-12-03T10:52:57.580875+00:00",
   "rejections": {
-    "publication_date_unknown": 74,
+    "publication_date_unknown": 75,
     "office_use_unconfirmed": 36,
-    "location_unknown": 87,
+    "location_unknown": 88,
     "excluded_or_index": 12,
     "outside_90_days": 1,
     "missing_title": 1,
@@ -212,7 +212,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-rupandehi-3d5062d1",
+      "url": "https://tigernivas.com/properties/house-dhanusha-d98d3d20",
       "reason": "location_unknown"
     },
     {
@@ -277,7 +277,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-kathmandu-445592e4",
+      "url": "https://tigernivas.com/properties/5-aana-house-for-sell-in-boudha-nayabasti-10dde906",
       "reason": "location_unknown"
     },
     {
@@ -308,8 +308,7 @@
     {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-6-okubahal-lalitpur-019e444ee4b0",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "publication_date_unknown"
     },
     {
       "source": "CharKilla",
@@ -328,7 +327,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "url": "https://tigernivas.com/properties/house-rupandehi-3d5062d1",
       "reason": "location_unknown"
     },
     {
@@ -368,7 +367,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "url": "https://tigernivas.com/properties/land-kathmandu-445592e4",
       "reason": "location_unknown"
     },
     {
@@ -407,6 +406,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/commercial-property-for-rent-14329",
       "reason": "location_unknown"
@@ -440,6 +444,11 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-imadol",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -739,7 +748,8 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/3-bhk-apartment-for-rent-14310",
-      "reason": "location_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Realty Nepal",
@@ -993,8 +1003,8 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/house-for-rent-in-thasikhel-CK-7435",
-      "reason": "location_unknown"
+      "url": "https://www.charkilla.com/properties/4bhk-fully-furnished-house-in-sirjansil-marg-CK-7422",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -1003,8 +1013,8 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/4bhk-fully-furnished-house-in-sirjansil-marg-CK-7422",
-      "reason": "office_use_unconfirmed"
+      "url": "https://www.charkilla.com/properties/prime-commerical-space-for-rent-in-kamalpokhari-CK-7470",
+      "reason": "location_unknown"
     },
     {
       "source": "Realty Nepal",
@@ -1138,7 +1148,7 @@
     {
       "source": "CharKilla",
       "status": "37 candidate links",
-      "pages": 3,
+      "pages": 4,
       "errors": []
     },
     {
@@ -1167,7 +1177,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "6 candidate links",
+      "status": "8 candidate links",
       "pages": 1,
       "errors": []
     },
