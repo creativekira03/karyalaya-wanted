@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-03T02:39:30.591127+00:00",
+  "last_run": "2026-12-03T06:36:29.377951+00:00",
   "rejections": {
-    "publication_date_unknown": 76,
+    "publication_date_unknown": 74,
     "office_use_unconfirmed": 36,
-    "location_unknown": 89,
-    "excluded_or_index": 13,
+    "location_unknown": 87,
+    "excluded_or_index": 12,
     "outside_90_days": 1,
-    "missing_title": 1
+    "missing_title": 1,
+    "fetch_error": 1
   },
   "details": [
     {
@@ -68,11 +69,6 @@
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/house-kathmandu-b9d15c72",
       "reason": "excluded_or_index"
-    },
-    {
-      "source": "Office Space Nepal",
-      "url": "https://www.officespacenepal.com/office_details/office-space-for-rent-at-kupandol-lalitpur",
-      "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -216,7 +212,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-kathmandu-445592e4",
+      "url": "https://tigernivas.com/properties/house-rupandehi-3d5062d1",
       "reason": "location_unknown"
     },
     {
@@ -281,8 +277,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-morang-c1915723",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/land-kathmandu-445592e4",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -312,7 +308,8 @@
     {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-6-okubahal-lalitpur-019e444ee4b0",
-      "reason": "publication_date_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "CharKilla",
@@ -331,7 +328,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-rupandehi-29bc6ac2",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
       "reason": "location_unknown"
     },
     {
@@ -371,7 +368,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-bara-4e738753",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
       "reason": "location_unknown"
     },
     {
@@ -410,11 +407,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
-      "reason": "location_unknown"
-    },
-    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/commercial-property-for-rent-14329",
       "reason": "location_unknown"
@@ -448,11 +440,6 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-imadol",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
-      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -986,7 +973,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/office-space-for-in-putalisadak-kathmandu",
+      "url": "https://www.charkilla.com/properties/commercial-space-in-thasikhel-CK-7441",
       "reason": "location_unknown"
     },
     {
@@ -996,7 +983,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-in-thasikhel-CK-7441",
+      "url": "https://www.charkilla.com/properties/house-for-rent-in-thasikhel-CK-7436",
       "reason": "location_unknown"
     },
     {
@@ -1006,7 +993,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/house-for-rent-in-thasikhel-CK-7436",
+      "url": "https://www.charkilla.com/properties/house-for-rent-in-thasikhel-CK-7435",
       "reason": "location_unknown"
     },
     {
@@ -1016,18 +1003,13 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/house-for-rent-in-thasikhel-CK-7435",
-      "reason": "location_unknown"
+      "url": "https://www.charkilla.com/properties/4bhk-fully-furnished-house-in-sirjansil-marg-CK-7422",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-bhimsengola-kathmandu-14001",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/4bhk-fully-furnished-house-in-sirjansil-marg-CK-7422",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -1155,7 +1137,7 @@
     },
     {
       "source": "CharKilla",
-      "status": "38 candidate links",
+      "status": "37 candidate links",
       "pages": 3,
       "errors": []
     },
@@ -1185,15 +1167,17 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "8 candidate links",
+      "status": "6 candidate links",
       "pages": 1,
       "errors": []
     },
     {
       "source": "Office Space Nepal",
-      "status": "1 candidate links",
+      "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ValueError: robots unavailable/disallowed"
+      ]
     },
     {
       "source": "Rental Nepal",
