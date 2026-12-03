@@ -1,13 +1,12 @@
 {
-  "last_run": "2026-12-03T10:52:57.580875+00:00",
+  "last_run": "2026-12-03T14:30:31.584439+00:00",
   "rejections": {
     "publication_date_unknown": 75,
-    "office_use_unconfirmed": 36,
-    "location_unknown": 88,
+    "office_use_unconfirmed": 37,
+    "location_unknown": 89,
     "excluded_or_index": 12,
     "outside_90_days": 1,
-    "missing_title": 1,
-    "fetch_error": 1
+    "missing_title": 1
   },
   "details": [
     {
@@ -74,11 +73,6 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/office-space-for-rent-in-jawalekhel-14343",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/land-for-rent-tasinchok-lalitpur-cmx64xy9d001y08l7h5cyq4ts",
-      "reason": "excluded_or_index"
     },
     {
       "source": "Property Karobar",
@@ -151,6 +145,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/land-for-rent-tasinchok-lalitpur-cmx64xy9d001y08l7h5cyq4ts",
+      "reason": "excluded_or_index"
+    },
+    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/1bhk-flat-for-rent-in-bagdol-lalitpur2320",
       "reason": "office_use_unconfirmed"
@@ -212,8 +211,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-dhanusha-d98d3d20",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/commercial-morang-32bf7aa4",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -277,18 +276,13 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/5-aana-house-for-sell-in-boudha-nayabasti-10dde906",
+      "url": "https://tigernivas.com/properties/house-dhanusha-d98d3d20",
       "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/godown-for-rent-satdobato-lalitpur-cmwqeohfs000307jr4rlm83og",
-      "reason": "excluded_or_index"
     },
     {
       "source": "Property Karobar",
@@ -327,13 +321,18 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-rupandehi-3d5062d1",
+      "url": "https://tigernivas.com/properties/5-aana-house-for-sell-in-boudha-nayabasti-10dde906",
       "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/godown-for-rent-satdobato-lalitpur-cmwqeohfs000307jr4rlm83og",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Property Karobar",
@@ -367,7 +366,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-kathmandu-445592e4",
+      "url": "https://tigernivas.com/properties/house-rupandehi-3d5062d1",
       "reason": "location_unknown"
     },
     {
@@ -456,11 +455,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-prabhat-higher-secondary-school-lalitpur-cmwj3v8ak000p08l5v3auzslh",
-      "reason": "excluded_or_index"
-    },
-    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/furnished-apartment-for-rent-in-jwagal-lalitpur",
       "reason": "office_use_unconfirmed"
@@ -481,11 +475,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668266",
-      "reason": "location_unknown"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-lalitpur-prime-location-available-C-722",
       "reason": "publication_date_unknown"
@@ -502,7 +491,7 @@
     },
     {
       "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-tikathali-lalitpur-cmwd9uw3l001407jphr5346pv",
+      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-prabhat-higher-secondary-school-lalitpur-cmwj3v8ak000p08l5v3auzslh",
       "reason": "excluded_or_index"
     },
     {
@@ -524,6 +513,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-25-64db61e42d37",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/premium-commercial-space-for-rent-in-baneshwor-6665131",
+      "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
@@ -559,6 +553,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-m85vqh8-nepal-5f78c13026f6",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668266",
+      "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
@@ -599,6 +598,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-4-f072-44705-nepal-88d66595bc35",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668268",
+      "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
@@ -671,11 +675,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668268",
-      "reason": "location_unknown"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/premium-office-space-for-rent-in-bakhundol-lalitpur-BA-C-425",
       "reason": "publication_date_unknown"
@@ -706,11 +705,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/2000-sqft-space-for-rent-in-lalitpur-BA-C-373",
       "reason": "office_use_unconfirmed"
@@ -737,7 +731,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -748,8 +742,7 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/3-bhk-apartment-for-rent-14310",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "location_unknown"
     },
     {
       "source": "Realty Nepal",
@@ -765,6 +758,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/house-for-rent",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12886186",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -790,6 +788,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/flat-for-rent",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -1129,7 +1132,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "16 candidate links",
+      "status": "18 candidate links",
       "pages": 1,
       "errors": []
     },
