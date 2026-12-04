@@ -17,7 +17,7 @@
       "date_reported": "2026-12-03T12:15:16.989Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-03T14:30:31.584439+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-03T14:30:31.584439+00:00",
@@ -42,7 +42,7 @@
       "date_reported": "2026-12-02T12:51:44.606Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T16:30:26.270784+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T16:30:26.270784+00:00",
@@ -67,7 +67,7 @@
       "date_reported": "2026-11-24T16:29:32Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T07:51:38.011685+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T07:51:38.011685+00:00",
@@ -92,7 +92,7 @@
       "date_reported": "2026-11-22T09:42:58.369Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -117,7 +117,7 @@
       "date_reported": "2026-11-19T15:45:30.014Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -142,7 +142,7 @@
       "date_reported": "2026-11-19T15:14:24.338Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -167,7 +167,7 @@
       "date_reported": "2026-11-17T11:04:03.872Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -192,7 +192,7 @@
       "date_reported": "2026-10-29T10:50:59.575Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -217,36 +217,11 @@
       "date_reported": "2026-10-10T17:24:23.348Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
           "rent": 25500
-        }
-      ]
-    },
-    {
-      "posted_time": "2026-10-03T08:02:59.795640+00:00",
-      "id": "5396d16464b316f4a21f",
-      "url": "https://ghar-bhada.com/property/1-large-commercial-hall-with-kitchen-for-rent-in-bagdol-841819",
-      "title": "Office space in Lalitpur",
-      "area": "Lalitpur",
-      "source": "Ghar Bhada",
-      "rent": 55000,
-      "rooms": null,
-      "distance": 2.46,
-      "phones": [],
-      "images": [],
-      "posted_earliest": "2026-10-03",
-      "posted_latest": "2026-10-03",
-      "date_reported": "2026-10-05T02:03:08.582999Z",
-      "date_observed": "2026-12-04",
-      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
-      "prices": [
-        {
-          "date": "2026-12-02T08:35:44.953243+00:00",
-          "rent": 55000
         }
       ]
     },
@@ -276,31 +251,6 @@
       ]
     },
     {
-      "posted_time": "2026-10-03T08:02:59.795124+00:00",
-      "id": "0cee267ca4e7f2a1d126",
-      "url": "https://ghar-bhada.com/property/4-bhk-commercial-space-for-rent-in-balkumari-631199",
-      "title": "Office space in Lalitpur",
-      "area": "Lalitpur",
-      "source": "Ghar Bhada",
-      "rent": 26000,
-      "rooms": null,
-      "distance": 2.98,
-      "phones": [],
-      "images": [],
-      "posted_earliest": "2026-10-03",
-      "posted_latest": "2026-10-03",
-      "date_reported": "2026-10-05T02:03:08.582071Z",
-      "date_observed": "2026-12-04",
-      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
-      "prices": [
-        {
-          "date": "2026-12-02T08:35:44.953243+00:00",
-          "rent": 26000
-        }
-      ]
-    },
-    {
       "posted_time": "2026-09-17T00:00:00+00:00",
       "id": "30d0d3f6edbbd5acc033",
       "url": "https://ghar-bhada.com/property/office-space-for-rent-in-patan-6680853",
@@ -317,7 +267,7 @@
       "date_reported": "2026-09-17T00:00:00Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -342,7 +292,7 @@
       "date_reported": "2026-09-17T00:00:00Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -367,16 +317,282 @@
       "date_reported": "2026-09-17T00:00:00Z",
       "date_observed": "2026-12-04",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-04T05:26:29.898099+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
           "rent": 675000
         }
       ]
+    },
+    {
+      "posted_time": "2026-09-10T00:00:00+00:00",
+      "id": "6981fc1db6230501e17a",
+      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-bakundol-6282739",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 220000,
+      "rooms": null,
+      "distance": 2.14,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-09-10",
+      "posted_latest": "2026-09-10",
+      "date_reported": "2026-09-10T00:00:00Z",
+      "date_observed": "2026-12-04",
+      "firstSeen": "2026-12-04T07:42:00.225378+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
+      "prices": [
+        {
+          "date": "2026-12-04T07:42:00.225378+00:00",
+          "rent": 220000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-09-09T00:00:00+00:00",
+      "id": "2c7c12e0ab6a9e2253fa",
+      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-kumaripati-6282745",
+      "title": "Office space in Kumaripati",
+      "area": "Kumaripati",
+      "source": "Ghar Bhada",
+      "rent": 300000,
+      "rooms": null,
+      "distance": 1.38,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-09-09",
+      "posted_latest": "2026-09-09",
+      "date_reported": "2026-09-09T00:00:00Z",
+      "date_observed": "2026-12-04",
+      "firstSeen": "2026-12-04T07:42:00.225378+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
+      "prices": [
+        {
+          "date": "2026-12-04T07:42:00.225378+00:00",
+          "rent": 300000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-09-09T00:00:00+00:00",
+      "id": "bee25cf7c1cd4b8e4d0a",
+      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-jawalakhel-6282749",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 250000,
+      "rooms": null,
+      "distance": 1.89,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-09-09",
+      "posted_latest": "2026-09-09",
+      "date_reported": "2026-09-09T00:00:00Z",
+      "date_observed": "2026-12-04",
+      "firstSeen": "2026-12-04T07:42:00.225378+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
+      "prices": [
+        {
+          "date": "2026-12-04T07:42:00.225378+00:00",
+          "rent": 250000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-10-03T08:02:59.795640+00:00",
+      "id": "5396d16464b316f4a21f",
+      "url": "https://ghar-bhada.com/property/1-large-commercial-hall-with-kitchen-for-rent-in-bagdol-841819",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 55000,
+      "rooms": null,
+      "distance": 2.46,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-09-05",
+      "posted_latest": "2026-09-05",
+      "date_reported": "2026-09-05T05:03:09.835241Z",
+      "date_observed": "2026-12-04",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 55000
+        }
+      ]
+    },
+    {
+      "posted_time": "2026-10-03T08:02:59.795124+00:00",
+      "id": "0cee267ca4e7f2a1d126",
+      "url": "https://ghar-bhada.com/property/4-bhk-commercial-space-for-rent-in-balkumari-631199",
+      "title": "Office space in Lalitpur",
+      "area": "Lalitpur",
+      "source": "Ghar Bhada",
+      "rent": 26000,
+      "rooms": null,
+      "distance": 2.98,
+      "phones": [],
+      "images": [],
+      "posted_earliest": "2026-09-05",
+      "posted_latest": "2026-09-05",
+      "date_reported": "2026-09-05T05:03:09.834372Z",
+      "date_observed": "2026-12-04",
+      "firstSeen": "2026-12-02T08:35:44.953243+00:00",
+      "lastSeen": "2026-12-04T07:42:00.225378+00:00",
+      "prices": [
+        {
+          "date": "2026-12-02T08:35:44.953243+00:00",
+          "rent": 26000
+        }
+      ]
     }
   ],
   "history": [
+    {
+      "date": "2026-12-04T07:42:00.225378+00:00",
+      "checked": 231,
+      "accepted": 17,
+      "new": 3,
+      "sources": [
+        {
+          "source": "Realty Nepal",
+          "status": "50 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "NepalSpace",
+          "status": "19 candidate links",
+          "pages": 8,
+          "errors": []
+        },
+        {
+          "source": "NiceHomes",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": [
+            "HTTPError: 403 Client Error: Forbidden for url: https://nicehomes.com.np/rent/?location=Lalitpur"
+          ]
+        },
+        {
+          "source": "Gharghaderi",
+          "status": "4 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Basobaas",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Khojdeu",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nepal Niwas",
+          "status": "19 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Ghar Bhada",
+          "status": "17 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Leaf Property Hub",
+          "status": "4 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Hamrobazar",
+          "status": "3 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "CharKilla",
+          "status": "37 candidate links",
+          "pages": 4,
+          "errors": []
+        },
+        {
+          "source": "SastoRent",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Property Door Key",
+          "status": "11 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nepal Real Estate Solution",
+          "status": "5 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Everest Realty",
+          "status": "4 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Tiger Nivas",
+          "status": "8 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Office Space Nepal",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": [
+            "ValueError: robots unavailable/disallowed"
+          ]
+        },
+        {
+          "source": "Rental Nepal",
+          "status": "20 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nawa Niwas",
+          "status": "14 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Property Karobar",
+          "status": "13 candidate links",
+          "pages": 1,
+          "errors": []
+        }
+      ],
+      "rejections": {
+        "publication_date_unknown": 75,
+        "office_use_unconfirmed": 36,
+        "location_unknown": 88,
+        "excluded_or_index": 13,
+        "outside_90_days": 1,
+        "missing_title": 1
+      },
+      "discovered": 231
+    },
     {
       "date": "2026-12-04T05:26:29.898099+00:00",
       "checked": 229,
@@ -2739,5 +2955,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-04T05:26:29.898099+00:00"
+  "updated_at": "2026-12-04T07:42:00.225378+00:00"
 }
