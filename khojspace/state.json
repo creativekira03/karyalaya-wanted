@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-04T02:32:30.014192+00:00",
+  "last_run": "2026-12-04T05:26:29.898099+00:00",
   "rejections": {
     "publication_date_unknown": 74,
-    "office_use_unconfirmed": 24,
+    "office_use_unconfirmed": 37,
     "location_unknown": 89,
     "excluded_or_index": 12,
     "outside_90_days": 1,
@@ -75,6 +75,11 @@
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/3bk-flat-on-rent-in-dhobigat-sanepa",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/flat-for-rent-in-birjung-14342",
       "reason": "location_unknown"
@@ -145,6 +150,11 @@
       "reason": "excluded_or_index"
     },
     {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/1bhk-flat-for-rent-in-bagdol-lalitpur2320",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/multi-storey-property-available-for-rent-in-manbhawan-14338",
       "reason": "publication_date_unknown"
@@ -210,6 +220,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/2bhk-flat-for-rent-in-nakhu-lalitpur2316",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-available-for-rent-14337",
       "reason": "location_unknown"
@@ -270,6 +285,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/1bhk-flat-for-rent-in-ranibu-thasikhel-lalitpur",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
       "reason": "location_unknown"
@@ -315,6 +335,11 @@
       "reason": "excluded_or_index"
     },
     {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/2bhk-flat-for-rent-in-bhaisepati-height-lalitpur",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
       "reason": "location_unknown"
@@ -348,6 +373,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/furnished-apartment-for-rent-in-dhapakhel-lalitpur",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -385,6 +415,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/semi-furnished-flat-on-rent-in-gwarko-lalitpur",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/commercial-property-for-rent-14329",
       "reason": "location_unknown"
@@ -418,6 +453,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-chandol-14328",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/furnished-apartment-for-rent-in-jwagal-lalitpur",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -455,6 +495,11 @@
       "reason": "excluded_or_index"
     },
     {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/semi-furnished-apartment-for-rent-in-balkumari-lalitpur",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-ratopul-14293",
       "reason": "location_unknown"
@@ -487,6 +532,11 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/3bhk-apartment-for-rent-14319",
+      "reason": "office_use_unconfirmed"
+    },
+    {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/brightcomfortable-2bhk-flat-for-rent-in-kumaripati-lalitpur",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -530,6 +580,11 @@
       "reason": "excluded_or_index"
     },
     {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/semi-furnished-apartment-on-rent-in-hattiban-lalitpur",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/urgent-sale!!-office-space-and-set-up-14283",
       "reason": "location_unknown"
@@ -558,6 +613,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/beautiful-apartment-in-suryabinayak-bhaktapur-14320",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/2bhk-furnished-apartment-on-rent-in-dhobighat-lalitpur",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -593,6 +653,11 @@
       "source": "Nawa Niwas",
       "url": "https://www.nawaniwas.com/listing/shutter-for-rent-chibahal-lalitpur-cmuze178o000r06lbk5zluhfg",
       "reason": "excluded_or_index"
+    },
+    {
+      "source": "Property Karobar",
+      "url": "https://www.propertykarobar.com/semifurnished-house-on-rent-in-bhaisepati-lalitpur",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -1046,7 +1111,9 @@
       "source": "Basobaas",
       "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ReadTimeout: HTTPSConnectionPool(host='basobaas.com', port=443): Read timed out. (read timeout=12)"
+      ]
     },
     {
       "source": "Khojdeu",
@@ -1136,11 +1203,9 @@
     },
     {
       "source": "Property Karobar",
-      "status": "0 candidate links",
+      "status": "13 candidate links",
       "pages": 1,
-      "errors": [
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "errors": []
     }
   ]
 }
