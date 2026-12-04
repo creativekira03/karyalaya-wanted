@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-04T07:42:00.225378+00:00",
+  "last_run": "2026-12-04T09:26:59.792358+00:00",
   "rejections": {
-    "publication_date_unknown": 75,
-    "office_use_unconfirmed": 36,
-    "location_unknown": 88,
+    "publication_date_unknown": 76,
+    "location_unknown": 86,
+    "office_use_unconfirmed": 35,
     "excluded_or_index": 13,
     "outside_90_days": 1,
     "missing_title": 1
@@ -21,8 +21,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/3bhk-apartment-for-rent-in-jawalakhel",
-      "reason": "office_use_unconfirmed"
+      "url": "https://nepalspace.com/properties/2700-sq-ft-commercial-space-for-rent",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Gharghaderi",
@@ -91,7 +91,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/1100-sq-ft-ground-floor-for-rent-in-chakupat-lalitpur",
+      "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur-2",
       "reason": "publication_date_unknown"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/4000sq-ft-commercial-building-for-rent",
+      "url": "https://nepalspace.com/properties/38000-sq-ft-commercial-space-on-rent",
       "reason": "publication_date_unknown"
     },
     {
@@ -236,7 +236,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/20000-sq-ft-commercial-space-for-rent-2",
+      "url": "https://nepalspace.com/properties/commercial-space-for-rent-in-batisputali-kathmandu",
       "reason": "location_unknown"
     },
     {
@@ -301,8 +301,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/4bhk-furnished-apartment-for-rent",
-      "reason": "office_use_unconfirmed"
+      "url": "https://nepalspace.com/properties/5000-sq-ft-commercial-space-for-rent-2",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Nepal Niwas",
@@ -351,7 +351,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/luxury-fully-furnished-apartment-for-rent-in-sanepa-lalitpur",
+      "url": "https://nepalspace.com/properties/4bhk-furnished-apartment-for-rent",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -396,8 +396,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/office-space-for-rent-in-lagankhel",
-      "reason": "publication_date_unknown"
+      "url": "https://nepalspace.com/properties/house-for-rent-4",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Nepal Niwas",
@@ -441,8 +441,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/house-for-rent-4",
-      "reason": "office_use_unconfirmed"
+      "url": "https://nepalspace.com/properties/office-space-for-rent-in-lagankhel",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -481,8 +481,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/commercial-space-for-rent-in-batisputali-kathmandu",
-      "reason": "location_unknown"
+      "url": "https://nepalspace.com/properties/1100-sq-ft-ground-floor-for-rent-in-chakupat-lalitpur",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -521,8 +521,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/5000-sq-ft-commercial-space-for-rent-2",
-      "reason": "excluded_or_index"
+      "url": "https://nepalspace.com/properties/4000sq-ft-commercial-building-for-rent",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -556,7 +556,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/1900-sq-ft-commercial-space-for-rent-3",
+      "url": "https://nepalspace.com/properties/20000-sq-ft-commercial-space-for-rent-2",
       "reason": "location_unknown"
     },
     {
@@ -601,8 +601,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/commercial-spaces-available-for-rent-in-khichapokhari-new-road-kathmandu",
-      "reason": "publication_date_unknown"
+      "url": "https://nepalspace.com/properties/1900-sq-ft-commercial-space-for-rent-3",
+      "reason": "location_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -636,7 +636,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/office-space-for-rent-in-dhobighat-lalitpur",
+      "url": "https://nepalspace.com/properties/commercial-spaces-available-for-rent-in-khichapokhari-new-road-kathmandu",
       "reason": "publication_date_unknown"
     },
     {
@@ -671,8 +671,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/commercial-building-for-rent-in-gyaneshwor-kathmandu",
-      "reason": "location_unknown"
+      "url": "https://nepalspace.com/properties/office-space-for-rent-in-dhobighat-lalitpur",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -701,8 +701,8 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/house-for-rent-in-gairidhara-kathmandu",
-      "reason": "location_unknown"
+      "url": "https://nepalspace.com/properties/luxury-fully-furnished-apartment-for-rent-in-sanepa-lalitpur",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Nepal Niwas",
@@ -726,7 +726,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur-2",
+      "url": "https://nepalspace.com/properties/4500-sqft-commercial-property-for-rent-in-ekantakuna-lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -756,7 +756,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/4500-sqft-commercial-property-for-rent-in-ekantakuna-lalitpur",
+      "url": "https://nepalspace.com/properties/3-ropani-land-for-sale-in-bakhundol-height-lalitpur-12",
       "reason": "publication_date_unknown"
     },
     {
@@ -785,11 +785,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/3-ropani-land-for-sale-in-bakhundol-height-lalitpur-12",
-      "reason": "publication_date_unknown"
-    },
-    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/flat-for-rent",
       "reason": "location_unknown"
@@ -808,11 +803,6 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-jawagal-14234",
       "reason": "location_unknown"
-    },
-    {
-      "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/house-on-sale-in-sanepa-lalitpur-2",
-      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -1089,7 +1079,7 @@
     },
     {
       "source": "NepalSpace",
-      "status": "19 candidate links",
+      "status": "17 candidate links",
       "pages": 8,
       "errors": []
     },
