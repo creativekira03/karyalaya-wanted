@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-04T21:02:15.882754+00:00",
+  "last_run": "2026-12-04T23:07:11.406973+00:00",
   "rejections": {
-    "publication_date_unknown": 75,
+    "publication_date_unknown": 74,
     "location_unknown": 83,
     "office_use_unconfirmed": 35,
     "excluded_or_index": 14,
     "outside_90_days": 1,
-    "missing_title": 1
+    "missing_title": 1,
+    "fetch_error": 1
   },
   "details": [
     {
@@ -642,7 +643,8 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-suitable-for-resi-or-office-purpose-14318",
-      "reason": "publication_date_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Nawa Niwas",
