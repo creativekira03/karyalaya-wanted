@@ -1,13 +1,12 @@
 {
-  "last_run": "2026-12-05T09:05:47.856873+00:00",
+  "last_run": "2026-12-05T11:07:00.887188+00:00",
   "rejections": {
     "publication_date_unknown": 75,
-    "location_unknown": 82,
+    "location_unknown": 84,
     "office_use_unconfirmed": 35,
-    "excluded_or_index": 14,
+    "excluded_or_index": 15,
     "outside_90_days": 1,
-    "missing_title": 1,
-    "fetch_error": 1
+    "missing_title": 1
   },
   "details": [
     {
@@ -137,8 +136,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/commercial-morang-a8c143c0",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/house-bhaktapur-2fc535fb",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -212,8 +211,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-sunsari-348aa478",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-kathmandu-5a3c76f9",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -277,7 +276,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-lalitpur-97d513d3",
+      "url": "https://tigernivas.com/properties/commercial-morang-a8c143c0",
       "reason": "excluded_or_index"
     },
     {
@@ -322,8 +321,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-makwanpur-b798d262",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/land-sunsari-348aa478",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -372,8 +371,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-lalitpur-97d513d3",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -417,8 +416,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-makwanpur-b798d262",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -461,6 +460,11 @@
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-chandol-14328",
       "reason": "location_unknown"
@@ -498,6 +502,11 @@
     {
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-mid-baneshwor-4",
+      "reason": "location_unknown"
+    },
+    {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
       "reason": "location_unknown"
     },
     {
@@ -613,8 +622,7 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/beautiful-apartment-in-suryabinayak-bhaktapur-14320",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "location_unknown"
     },
     {
       "source": "Property Karobar",
@@ -1152,7 +1160,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "7 candidate links",
+      "status": "9 candidate links",
       "pages": 1,
       "errors": []
     },
