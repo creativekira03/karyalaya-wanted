@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-05T03:14:18.225383+00:00",
+  "last_run": "2026-12-05T05:17:07.520785+00:00",
   "rejections": {
-    "publication_date_unknown": 70,
-    "location_unknown": 80,
-    "office_use_unconfirmed": 37,
-    "excluded_or_index": 14,
+    "publication_date_unknown": 75,
+    "location_unknown": 83,
+    "office_use_unconfirmed": 35,
+    "excluded_or_index": 13,
     "outside_90_days": 1,
     "missing_title": 1
   },
@@ -51,7 +51,7 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/house-for-rent-bhimsen-gola",
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-new-baneshwor-12",
       "reason": "location_unknown"
     },
     {
@@ -121,8 +121,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/house-for-rent-bhaisepati",
-      "reason": "office_use_unconfirmed"
+      "url": "https://propertydoorkey.com/property/house-for-rent-thasikhel",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Real Estate Solution",
@@ -196,7 +196,7 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-baluwatar-2",
+      "url": "https://propertydoorkey.com/property/house-for-rent-babarmahal",
       "reason": "location_unknown"
     },
     {
@@ -261,7 +261,7 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/3bhk-apartment-for-rent-tokha",
+      "url": "https://propertydoorkey.com/property/house-for-rent-kageshwori-manohara",
       "reason": "location_unknown"
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/3bhk-house-for-rent-bhaisepati",
-      "reason": "office_use_unconfirmed"
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-kalopul-3",
+      "reason": "location_unknown"
     },
     {
       "source": "Nepal Real Estate Solution",
@@ -321,7 +321,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-morang-c776db9c",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
       "reason": "location_unknown"
     },
     {
@@ -366,13 +366,13 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/3bhk-apartment-for-rent-sanepa-2",
-      "reason": "office_use_unconfirmed"
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-kalopul-2",
+      "reason": "location_unknown"
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/commercial-morang-32bf7aa4",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -391,7 +391,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/luxury-fully-furnished-apartment-for-rent-in-sanepa-lalitpur",
+      "url": "https://nepalspace.com/properties/house-for-rent-4",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -411,12 +411,7 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-building-for-rent-baluwatar",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-baluwatar-3",
       "reason": "location_unknown"
     },
     {
@@ -436,7 +431,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/4500-sqft-commercial-property-for-rent-in-ekantakuna-lalitpur",
+      "url": "https://nepalspace.com/properties/office-space-for-rent-in-lagankhel",
       "reason": "publication_date_unknown"
     },
     {
@@ -456,13 +451,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-jawlakhel-2",
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-imadol",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
-      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -481,7 +471,7 @@
     },
     {
       "source": "NepalSpace",
-      "url": "https://nepalspace.com/properties/3-ropani-land-for-sale-in-bakhundol-height-lalitpur-12",
+      "url": "https://nepalspace.com/properties/1100-sq-ft-ground-floor-for-rent-in-chakupat-lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -501,8 +491,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-bhaisepati",
-      "reason": "publication_date_unknown"
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-mid-baneshwor-4",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -525,6 +515,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/4000sq-ft-commercial-building-for-rent",
+      "reason": "publication_date_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-25-64db61e42d37",
       "reason": "publication_date_unknown"
@@ -536,8 +531,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-baluwatar",
-      "reason": "location_unknown"
+      "url": "https://propertydoorkey.com/property/whole-commercial-b-uilding-for-rent-sankhamul",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -555,6 +550,11 @@
       "reason": "excluded_or_index"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/20000-sq-ft-commercial-space-for-rent-2",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-m85vqh8-nepal-5f78c13026f6",
       "reason": "publication_date_unknown"
@@ -566,8 +566,8 @@
     },
     {
       "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-patan",
-      "reason": "publication_date_unknown"
+      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-sankhamul-3",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -590,6 +590,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/1900-sq-ft-commercial-space-for-rent-3",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-4-f072-44705-nepal-88d66595bc35",
       "reason": "publication_date_unknown"
@@ -598,11 +603,6 @@
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-manbhawan-lalitpur-2350-sqft-office-space-BA-C-519",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Property Door Key",
-      "url": "https://propertydoorkey.com/property/commercial-space-for-rent-anamnagar-4",
-      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -618,6 +618,11 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-naxal-14265",
       "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/commercial-spaces-available-for-rent-in-khichapokhari-new-road-kathmandu",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -650,6 +655,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/office-space-for-rent-in-dhobighat-lalitpur",
+      "reason": "publication_date_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-m84x3vx-e4cc71ae6702",
       "reason": "publication_date_unknown"
@@ -675,6 +685,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/luxury-fully-furnished-apartment-for-rent-in-sanepa-lalitpur",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent",
       "reason": "location_unknown"
@@ -692,6 +707,11 @@
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-sanepa-lalitpur-14260",
+      "reason": "publication_date_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/4500-sqft-commercial-property-for-rent-in-ekantakuna-lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -717,6 +737,11 @@
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-jhamsikhel-14253",
+      "reason": "publication_date_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/3-ropani-land-for-sale-in-bakhundol-height-lalitpur-12",
       "reason": "publication_date_unknown"
     },
     {
@@ -1034,13 +1059,9 @@
     },
     {
       "source": "NepalSpace",
-      "status": "9 candidate links",
+      "status": "17 candidate links",
       "pages": 8,
-      "errors": [
-        "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ]
+      "errors": []
     },
     {
       "source": "NiceHomes",
@@ -1106,7 +1127,7 @@
     },
     {
       "source": "Property Door Key",
-      "status": "12 candidate links",
+      "status": "11 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -1124,7 +1145,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "8 candidate links",
+      "status": "6 candidate links",
       "pages": 1,
       "errors": []
     },
