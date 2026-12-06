@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-06T05:18:28.644919+00:00",
+  "last_run": "2026-12-06T07:27:03.120042+00:00",
   "rejections": {
-    "publication_date_unknown": 75,
-    "location_unknown": 84,
+    "publication_date_unknown": 70,
+    "location_unknown": 83,
     "office_use_unconfirmed": 35,
-    "excluded_or_index": 14,
+    "excluded_or_index": 15,
     "outside_90_days": 1,
-    "missing_title": 1
+    "missing_title": 1,
+    "fetch_error": 1
   },
   "details": [
     {
@@ -17,11 +18,6 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/2700-sq-ft-commercial-space-for-rent",
-      "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9966-house-for-rent-in-patan-lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -90,11 +86,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9963-Commercial-Space-For-Rent-At-Pulchowk-Lalitpur",
-      "reason": "publication_date_unknown"
-    },
-    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/lalitpur/office-space-for-rent",
       "reason": "publication_date_unknown"
@@ -136,8 +127,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-bhaktapur-2fc535fb",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-bara-51d077fe",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -162,11 +153,6 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/38000-sq-ft-commercial-space-on-rent",
-      "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9961-29000-Sq.Ft-Building-For-Rent-At-Pulchowk-Lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -211,8 +197,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-5a3c76f9",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/house-bhaktapur-2fc535fb",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -233,11 +219,6 @@
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/commercial-space-for-rent-in-batisputali-kathmandu",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9960-2000-Sq.Ft-Office-Space-For-Rent-At-Kupandol-Lalitpur",
-      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -276,7 +257,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/commercial-morang-a8c143c0",
+      "url": "https://tigernivas.com/properties/house-kathmandu-5a3c76f9",
       "reason": "excluded_or_index"
     },
     {
@@ -321,8 +302,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-sunsari-348aa478",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/commercial-morang-a8c143c0",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -371,8 +352,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-lalitpur-97d513d3",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/land-sunsari-348aa478",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -612,7 +593,7 @@
     {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-manbhawan-lalitpur-2350-sqft-office-space-BA-C-519",
-      "reason": "publication_date_unknown"
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -692,7 +673,8 @@
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-tripureshwor-14261",
-      "reason": "location_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "NepalSpace",
@@ -1083,9 +1065,11 @@
     },
     {
       "source": "Gharghaderi",
-      "status": "4 candidate links",
+      "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ReadTimeout: HTTPSConnectionPool(host='www.gharghaderi.com', port=443): Read timed out. (read timeout=12)"
+      ]
     },
     {
       "source": "Basobaas",
