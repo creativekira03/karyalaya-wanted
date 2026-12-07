@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-07T09:40:42.133618+00:00",
+  "last_run": "2026-12-07T11:20:49.571576+00:00",
   "rejections": {
-    "publication_date_unknown": 75,
-    "location_unknown": 83,
+    "publication_date_unknown": 74,
+    "location_unknown": 82,
     "office_use_unconfirmed": 36,
     "excluded_or_index": 17,
     "outside_90_days": 1,
     "missing_title": 1,
-    "fetch_error": 1
+    "fetch_error": 2
   },
   "details": [
     {
@@ -282,7 +282,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-d45db04a",
+      "url": "https://tigernivas.com/properties/house-kathmandu-9d098ac9",
       "reason": "excluded_or_index"
     },
     {
@@ -321,14 +321,9 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Nepal Real Estate Solution",
-      "url": "https://realestateinnepal.com/house-for-rent-in-prime-location-jhamsikhel-lalitpur",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kaski-4776786e",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-kathmandu-d45db04a",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -353,8 +348,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/4bhk-furnished-apartment-for-rent",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Nepal Niwas",
@@ -378,8 +372,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-9d098ac9",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/house-kaski-4776786e",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -554,7 +548,8 @@
     {
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/whole-commercial-b-uilding-for-rent-sankhamul",
-      "reason": "publication_date_unknown"
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Tiger Nivas",
@@ -594,7 +589,8 @@
     {
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-sankhamul-3",
-      "reason": "location_unknown"
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Rental Nepal",
@@ -1165,7 +1161,7 @@
     },
     {
       "source": "Nepal Real Estate Solution",
-      "status": "5 candidate links",
+      "status": "4 candidate links",
       "pages": 1,
       "errors": []
     },
