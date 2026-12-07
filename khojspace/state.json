@@ -1,11 +1,10 @@
 {
-  "last_run": "2026-12-07T13:36:55.325382+00:00",
+  "last_run": "2026-12-07T15:22:01.747760+00:00",
   "rejections": {
     "publication_date_unknown": 75,
     "location_unknown": 83,
-    "office_use_unconfirmed": 35,
-    "fetch_error": 2,
-    "excluded_or_index": 14,
+    "office_use_unconfirmed": 36,
+    "excluded_or_index": 13,
     "outside_90_days": 1,
     "missing_title": 1
   },
@@ -63,8 +62,7 @@
     {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/558",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "excluded_or_index"
     },
     {
       "source": "Tiger Nivas",
@@ -323,8 +321,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-d45db04a",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/house-kathmandu-faf5f4bd",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -373,7 +371,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kaski-4776786e",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
       "reason": "location_unknown"
     },
     {
@@ -418,7 +416,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
       "reason": "location_unknown"
     },
     {
@@ -460,11 +458,6 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-imadol",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
-      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -512,11 +505,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-prabhat-higher-secondary-school-lalitpur-cmwj3v8ak000p08l5v3auzslh",
-      "reason": "excluded_or_index"
-    },
-    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/semi-furnished-apartment-for-rent-in-balkumari-lalitpur",
       "reason": "office_use_unconfirmed"
@@ -550,6 +538,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/3bhk-apartment-for-rent-14319",
       "reason": "office_use_unconfirmed"
+    },
+    {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-kamala-general-store-lalitpur-17-lalitpur-lalitpur-cmvs4sdmi000g07l2s2cbtf1r",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Property Karobar",
@@ -587,11 +580,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-kamala-general-store-lalitpur-17-lalitpur-lalitpur-cmvs4sdmi000g07l2s2cbtf1r",
-      "reason": "excluded_or_index"
-    },
-    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/semi-furnished-apartment-on-rent-in-hattiban-lalitpur",
       "reason": "office_use_unconfirmed"
@@ -620,6 +608,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/beautiful-apartment-in-suryabinayak-bhaktapur-14320",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-chibahal-lalitpur-cmuze178o000r06lbk5zluhfg",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Property Karobar",
@@ -653,8 +646,8 @@
     },
     {
       "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-chibahal-lalitpur-cmuze178o000r06lbk5zluhfg",
-      "reason": "excluded_or_index"
+      "url": "https://www.nawaniwas.com/listing/godown-for-rent-chakupat-lalitpur-cmuzdg7ch000106lbnka8qqlj",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Property Karobar",
@@ -684,12 +677,6 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/4-bhk-colony-house-for-rent-14311",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
-    },
-    {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/godown-for-rent-chakupat-lalitpur-cmuzdg7ch000106lbnka8qqlj",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -1163,7 +1150,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "8 candidate links",
+      "status": "7 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -1181,7 +1168,7 @@
     },
     {
       "source": "Nawa Niwas",
-      "status": "14 candidate links",
+      "status": "13 candidate links",
       "pages": 1,
       "errors": []
     },
