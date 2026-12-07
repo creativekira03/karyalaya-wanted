@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-07T19:39:23.421518+00:00",
+  "last_run": "2026-12-07T21:11:21.515499+00:00",
   "rejections": {
     "publication_date_unknown": 55,
-    "location_unknown": 74,
+    "location_unknown": 73,
     "office_use_unconfirmed": 30,
-    "fetch_error": 2,
+    "fetch_error": 3,
     "excluded_or_index": 11,
     "outside_90_days": 1,
     "missing_title": 1
@@ -344,7 +344,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668266",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668268",
       "reason": "location_unknown"
     },
     {
@@ -384,7 +384,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/premium-commercial-space-for-rent-in-baneshwor-6665131",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668266",
       "reason": "location_unknown"
     },
     {
@@ -424,7 +424,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668268",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668269",
       "reason": "location_unknown"
     },
     {
@@ -456,11 +456,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-18-j8x4j3w-ekantakuna-tikabhairab-rd-karyabinayak-44700-1e5c65aa8552",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668269",
-      "reason": "location_unknown"
     },
     {
       "source": "Property Door Key",
@@ -558,6 +553,11 @@
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/premium-commercial-space-for-rent-in-baneshwor-6665131",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/beautiful-apartment-in-suryabinayak-bhaktapur-14320",
       "reason": "location_unknown"
@@ -575,7 +575,8 @@
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-naxal-14265",
-      "reason": "location_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "NepalSpace",
@@ -683,6 +684,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/flat-for-rent-in-sanepa-14307",
       "reason": "location_unknown"
@@ -696,11 +702,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/flat-for-rent",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Rental Nepal",
@@ -930,7 +931,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "18 candidate links",
+      "status": "17 candidate links",
       "pages": 1,
       "errors": []
     },
