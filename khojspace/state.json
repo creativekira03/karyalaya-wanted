@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-07T07:51:44.167295+00:00",
+  "last_run": "2026-12-07T09:40:42.133618+00:00",
   "rejections": {
-    "publication_date_unknown": 74,
+    "publication_date_unknown": 75,
     "location_unknown": 83,
     "office_use_unconfirmed": 36,
     "excluded_or_index": 17,
@@ -272,7 +272,7 @@
     },
     {
       "source": "Nepal Real Estate Solution",
-      "url": "https://realestateinnepal.com/house-for-rent-in-prime-location-jhamsikhel-lalitpur",
+      "url": "https://realestateinnepal.com/8-aana-house-for-rent-in-sanepa-lalitpur",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -322,7 +322,7 @@
     },
     {
       "source": "Nepal Real Estate Solution",
-      "url": "https://realestateinnepal.com/2-ropani-house-for-rent-in-bhaisepati-lalitpur",
+      "url": "https://realestateinnepal.com/house-for-rent-in-prime-location-jhamsikhel-lalitpur",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -353,7 +353,8 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/4bhk-furnished-apartment-for-rent",
-      "reason": "office_use_unconfirmed"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Nepal Niwas",
@@ -648,8 +649,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/commercial-spaces-available-for-rent-in-khichapokhari-new-road-kathmandu",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -778,7 +778,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12886186",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -800,6 +800,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/flat-for-rent",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -1124,7 +1129,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "17 candidate links",
+      "status": "18 candidate links",
       "pages": 1,
       "errors": []
     },
