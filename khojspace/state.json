@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-07T05:28:55.239948+00:00",
+  "last_run": "2026-12-07T07:51:44.167295+00:00",
   "rejections": {
     "publication_date_unknown": 74,
     "location_unknown": 83,
-    "office_use_unconfirmed": 35,
+    "office_use_unconfirmed": 36,
     "excluded_or_index": 17,
     "outside_90_days": 1,
-    "missing_title": 1
+    "missing_title": 1,
+    "fetch_error": 1
   },
   "details": [
     {
@@ -68,6 +69,11 @@
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/house-kathmandu-b9d15c72",
       "reason": "excluded_or_index"
+    },
+    {
+      "source": "Office Space Nepal",
+      "url": "https://www.officespacenepal.com/office_details/office-space-for-rent-at-kupandol-lalitpur",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -321,8 +327,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-sunsari-9bab1c52",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/house-kaski-4776786e",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -371,7 +377,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-bara-51d077fe",
+      "url": "https://tigernivas.com/properties/house-kathmandu-9d098ac9",
       "reason": "excluded_or_index"
     },
     {
@@ -416,8 +422,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-bhaktapur-2fc535fb",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-sunsari-9bab1c52",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -461,7 +467,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-5a3c76f9",
+      "url": "https://tigernivas.com/properties/house-bara-51d077fe",
       "reason": "excluded_or_index"
     },
     {
@@ -642,7 +648,8 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/commercial-spaces-available-for-rent-in-khichapokhari-new-road-kathmandu",
-      "reason": "publication_date_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Nepal Niwas",
@@ -995,6 +1002,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "CharKilla",
+      "url": "https://www.charkilla.com/properties/house-for-rent-CK-7562",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/furnished-office-space-for-rent-in-sanepa-lalitpur-14008",
       "reason": "publication_date_unknown"
@@ -1130,7 +1142,7 @@
     },
     {
       "source": "CharKilla",
-      "status": "35 candidate links",
+      "status": "36 candidate links",
       "pages": 4,
       "errors": []
     },
@@ -1166,11 +1178,9 @@
     },
     {
       "source": "Office Space Nepal",
-      "status": "0 candidate links",
+      "status": "1 candidate links",
       "pages": 1,
-      "errors": [
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "errors": []
     },
     {
       "source": "Rental Nepal",
