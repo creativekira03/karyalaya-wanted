@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-08T15:19:59.258236+00:00",
+  "last_run": "2026-12-08T17:21:58.401173+00:00",
   "rejections": {
     "location_unknown": 83,
     "publication_date_unknown": 74,
-    "office_use_unconfirmed": 34,
+    "office_use_unconfirmed": 35,
     "excluded_or_index": 11,
     "outside_90_days": 1,
     "missing_title": 1
@@ -740,6 +740,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-lagankhel-BA-C-365",
       "reason": "publication_date_unknown"
@@ -1077,7 +1082,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "16 candidate links",
+      "status": "17 candidate links",
       "pages": 1,
       "errors": []
     },
