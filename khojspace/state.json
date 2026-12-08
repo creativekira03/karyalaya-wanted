@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-08T17:21:58.401173+00:00",
+  "last_run": "2026-12-08T19:16:47.865392+00:00",
   "rejections": {
     "location_unknown": 83,
     "publication_date_unknown": 74,
-    "office_use_unconfirmed": 35,
+    "office_use_unconfirmed": 34,
     "excluded_or_index": 11,
-    "outside_90_days": 1,
+    "outside_90_days": 3,
     "missing_title": 1
   },
   "details": [
@@ -660,6 +660,11 @@
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-gwarkhu-6282747",
+      "reason": "outside_90_days"
+    },
+    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-house-for-rent-BA-C-478",
       "reason": "publication_date_unknown"
@@ -683,6 +688,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-jawalakhel-6282749",
+      "reason": "outside_90_days"
     },
     {
       "source": "CharKilla",
@@ -738,11 +748,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/house-for-rent",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -1082,7 +1087,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "17 candidate links",
+      "status": "16 candidate links",
       "pages": 1,
       "errors": []
     },
