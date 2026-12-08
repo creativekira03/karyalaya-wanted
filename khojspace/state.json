@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-08T11:12:07.460983+00:00",
+  "last_run": "2026-12-08T13:32:58.639048+00:00",
   "rejections": {
     "location_unknown": 83,
     "publication_date_unknown": 74,
     "office_use_unconfirmed": 34,
-    "excluded_or_index": 12,
+    "excluded_or_index": 11,
     "outside_90_days": 1,
     "missing_title": 1
   },
@@ -281,8 +281,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-bhaktapur-bacbcdbd",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -321,7 +321,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
       "reason": "location_unknown"
     },
     {
@@ -367,11 +367,6 @@
     {
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-kalopul-2",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
       "reason": "location_unknown"
     },
     {
@@ -1130,7 +1125,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "6 candidate links",
+      "status": "5 candidate links",
       "pages": 1,
       "errors": []
     },
