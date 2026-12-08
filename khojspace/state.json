@@ -1,19 +1,18 @@
 {
-  "last_run": "2026-12-08T07:36:01.760439+00:00",
+  "last_run": "2026-12-08T09:25:16.573100+00:00",
   "rejections": {
-    "publication_date_unknown": 75,
-    "location_unknown": 83,
-    "office_use_unconfirmed": 34,
+    "location_unknown": 84,
+    "publication_date_unknown": 74,
+    "office_use_unconfirmed": 35,
     "excluded_or_index": 12,
     "outside_90_days": 1,
-    "missing_title": 1,
-    "fetch_error": 1
+    "missing_title": 1
   },
   "details": [
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-jawalekhel-14343",
-      "reason": "publication_date_unknown"
+      "url": "https://www.realtynepal.com/property/flat-for-rent-in-birjung-14342",
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -47,7 +46,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/1100sq-ftcommercial-space-in-pulchowk-CK-7197",
+      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-lalitpur-BA-CO-011",
       "reason": "publication_date_unknown"
     },
     {
@@ -77,8 +76,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/office-space-for-rent-in-jawalekhel-14343",
-      "reason": "publication_date_unknown"
+      "url": "https://www.rentalnepal.com/property/flat-for-rent-in-birjung-14342",
+      "reason": "location_unknown"
     },
     {
       "source": "Property Karobar",
@@ -87,8 +86,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/flat-for-rent-in-birjung-14342",
-      "reason": "location_unknown"
+      "url": "https://www.realtynepal.com/property/multi-storey-property-available-for-rent-in-manbhawan-14338",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "NepalSpace",
@@ -122,7 +121,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-jawalakhel-CK-7166",
+      "url": "https://www.charkilla.com/properties/1100sq-ftcommercial-space-in-pulchowk-CK-7197",
       "reason": "publication_date_unknown"
     },
     {
@@ -147,7 +146,7 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/flat-for-rent-in-birjung-14342",
+      "url": "https://www.rentalnepal.com/property/office-space-available-for-rent-14337",
       "reason": "location_unknown"
     },
     {
@@ -162,8 +161,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/multi-storey-property-available-for-rent-in-manbhawan-14338",
-      "reason": "publication_date_unknown"
+      "url": "https://www.realtynepal.com/property/office-space-available-for-rent-14337",
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -197,7 +196,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-satdobato-lalitpur-CK-6337",
+      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-jawalakhel-CK-7166",
       "reason": "publication_date_unknown"
     },
     {
@@ -217,12 +216,12 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-bhaktapur-bacbcdbd",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/land-kathmandu-6ed8e8f1",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/office-space-available-for-rent-14337",
+      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
       "reason": "location_unknown"
     },
     {
@@ -232,7 +231,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-available-for-rent-14337",
+      "url": "https://www.realtynepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
       "reason": "location_unknown"
     },
     {
@@ -262,7 +261,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-mahalaxmisthan-lalitpur-CK-2333",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-satdobato-lalitpur-CK-6337",
       "reason": "publication_date_unknown"
     },
     {
@@ -282,12 +281,12 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-33cde877",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-bhaktapur-bacbcdbd",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
+      "url": "https://www.rentalnepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
       "reason": "location_unknown"
     },
     {
@@ -297,7 +296,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
+      "url": "https://www.realtynepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
       "reason": "location_unknown"
     },
     {
@@ -312,7 +311,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-near-labim-mall-CK-1173",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-mahalaxmisthan-lalitpur-CK-2333",
       "reason": "publication_date_unknown"
     },
     {
@@ -322,13 +321,13 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "url": "https://tigernivas.com/properties/house-kathmandu-33cde877",
       "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
-      "reason": "location_unknown"
+      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nawa Niwas",
@@ -342,8 +341,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
-      "reason": "location_unknown"
+      "url": "https://www.realtynepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "NepalSpace",
@@ -362,7 +361,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commerical-space-for-rent-in-bhaisepati-complex--CK-1019",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-near-labim-mall-CK-1173",
       "reason": "publication_date_unknown"
     },
     {
@@ -372,13 +371,13 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
       "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
-      "reason": "publication_date_unknown"
+      "url": "https://www.rentalnepal.com/property/commercial-property-for-rent-14329",
+      "reason": "location_unknown"
     },
     {
       "source": "Property Karobar",
@@ -387,8 +386,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
-      "reason": "publication_date_unknown"
+      "url": "https://www.realtynepal.com/property/commercial-property-for-rent-14329",
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -407,7 +406,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-sanepa-lalitpur-C-760",
+      "url": "https://www.charkilla.com/properties/commerical-space-for-rent-in-bhaisepati-complex--CK-1019",
       "reason": "publication_date_unknown"
     },
     {
@@ -416,8 +415,13 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/commercial-property-for-rent-14329",
+      "url": "https://www.rentalnepal.com/property/house-for-rent-in-chandol-14328",
       "reason": "location_unknown"
     },
     {
@@ -427,7 +431,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/commercial-property-for-rent-14329",
+      "url": "https://www.realtynepal.com/property/house-for-rent-in-chandol-14328",
       "reason": "location_unknown"
     },
     {
@@ -447,7 +451,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-gwarko-lalitpur-office-space-near-royal-tulip-hotel-C-758",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-sanepa-lalitpur-C-760",
       "reason": "publication_date_unknown"
     },
     {
@@ -457,7 +461,7 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-in-chandol-14328",
+      "url": "https://www.rentalnepal.com/property/office-space-for-rent-14324",
       "reason": "location_unknown"
     },
     {
@@ -467,7 +471,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/house-for-rent-in-chandol-14328",
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-ratopul-14293",
       "reason": "location_unknown"
     },
     {
@@ -482,7 +486,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-lalitpur-prime-location-available-C-722",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-gwarko-lalitpur-office-space-near-royal-tulip-hotel-C-758",
       "reason": "publication_date_unknown"
     },
     {
@@ -492,8 +496,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/office-space-for-rent-14324",
-      "reason": "location_unknown"
+      "url": "https://www.rentalnepal.com/property/3bhk-apartment-for-rent-14319",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Property Karobar",
@@ -502,8 +506,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-ratopul-14293",
-      "reason": "location_unknown"
+      "url": "https://www.realtynepal.com/property/room-for-rent-|-पुल्चोक-ललितपुर-exclusive-commercial-space-available-sp-14288",
+      "reason": "excluded_or_index"
     },
     {
       "source": "NepalSpace",
@@ -517,7 +521,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/-commercial-space-rent-in-tachikhel-lalitpur--BA-C-561",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-lalitpur-prime-location-available-C-722",
       "reason": "publication_date_unknown"
     },
     {
@@ -527,8 +531,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/3bhk-apartment-for-rent-14319",
-      "reason": "office_use_unconfirmed"
+      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-suitable-for-resi-or-office-purpose-14318",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nawa Niwas",
@@ -542,8 +546,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/room-for-rent-|-पुल्चोक-ललितपुर-exclusive-commercial-space-available-sp-14288",
-      "reason": "excluded_or_index"
+      "url": "https://www.realtynepal.com/property/urgent-sale!!-office-space-and-set-up-14283",
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -557,7 +561,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/spacious-office-space-for-rent-in-kupondol-lalitpur-BA-C-531",
+      "url": "https://www.charkilla.com/properties/-commercial-space-rent-in-tachikhel-lalitpur--BA-C-561",
       "reason": "publication_date_unknown"
     },
     {
@@ -577,7 +581,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/urgent-sale!!-office-space-and-set-up-14283",
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-naxal-14265",
       "reason": "location_unknown"
     },
     {
@@ -597,8 +601,8 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-manbhawan-lalitpur-2350-sqft-office-space-BA-C-519",
-      "reason": "excluded_or_index"
+      "url": "https://www.charkilla.com/properties/spacious-office-space-for-rent-in-kupondol-lalitpur-BA-C-531",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -617,7 +621,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-naxal-14265",
+      "url": "https://www.realtynepal.com/property/commercial-space-for-rent-–-tinkunekoteshwor-14262",
       "reason": "location_unknown"
     },
     {
@@ -632,13 +636,13 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-house-for-rent-BA-C-478",
-      "reason": "publication_date_unknown"
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-manbhawan-lalitpur-2350-sqft-office-space-BA-C-519",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-suitable-for-resi-or-office-purpose-14318",
-      "reason": "publication_date_unknown"
+      "url": "https://www.rentalnepal.com/property/4-bhk-colony-house-for-rent-14311",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Nawa Niwas",
@@ -652,7 +656,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/commercial-space-for-rent-–-tinkunekoteshwor-14262",
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-tripureshwor-14261",
       "reason": "location_unknown"
     },
     {
@@ -667,19 +671,18 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/premium-office-space-for-rent-in-bakhundol-lalitpur-BA-C-425",
+      "url": "https://www.charkilla.com/properties/commercial-house-for-rent-BA-C-478",
       "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/4-bhk-colony-house-for-rent-14311",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "url": "https://www.rentalnepal.com/property/house-for-rent-–-office-purpose-14300",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-tripureshwor-14261",
-      "reason": "location_unknown"
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-sanepa-lalitpur-14260",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "NepalSpace",
@@ -693,17 +696,17 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/2000-sqft-space-for-rent-in-lalitpur-BA-C-373",
-      "reason": "office_use_unconfirmed"
-    },
-    {
-      "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-–-office-purpose-14300",
+      "url": "https://www.charkilla.com/properties/premium-office-space-for-rent-in-bakhundol-lalitpur-BA-C-425",
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Rental Nepal",
+      "url": "https://www.rentalnepal.com/property/3-bhk-apartment-for-rent-14310",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-sanepa-lalitpur-14260",
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-jhamsikhel-14253",
       "reason": "publication_date_unknown"
     },
     {
@@ -723,18 +726,18 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-lagankhel-BA-C-365",
-      "reason": "publication_date_unknown"
+      "url": "https://www.charkilla.com/properties/2000-sqft-space-for-rent-in-lalitpur-BA-C-373",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/3-bhk-apartment-for-rent-14310",
+      "url": "https://www.rentalnepal.com/property/flat-for-rent-in-sanepa-14307",
       "reason": "location_unknown"
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-jhamsikhel-14253",
-      "reason": "publication_date_unknown"
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-dhobighat-14252",
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -753,27 +756,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/space-for-rent-in-lalitpur-BA-CO-016",
-      "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/flat-for-rent-in-sanepa-14307",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-dhobighat-14252",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "Nepal Niwas",
-      "url": "https://nepalniwas.com/properties/nepal/flat-for-rent",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-lalitpur-BA-CO-014",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-lagankhel-BA-C-365",
       "reason": "publication_date_unknown"
     },
     {
@@ -788,12 +771,12 @@
     },
     {
       "source": "Nepal Niwas",
-      "url": "https://nepalniwas.com/properties/kathmandu/flat-for-rent",
+      "url": "https://nepalniwas.com/properties/nepal/flat-for-rent",
       "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-BA-CO-013",
+      "url": "https://www.charkilla.com/properties/space-for-rent-in-lalitpur-BA-CO-016",
       "reason": "publication_date_unknown"
     },
     {
@@ -807,8 +790,13 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Nepal Niwas",
+      "url": "https://nepalniwas.com/properties/kathmandu/flat-for-rent",
+      "reason": "location_unknown"
+    },
+    {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-lalitpur-BA-CO-011",
+      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-lalitpur-BA-CO-014",
       "reason": "publication_date_unknown"
     },
     {
@@ -823,8 +811,8 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-sanepa-lalitpur-",
-      "reason": "excluded_or_index"
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-BA-CO-013",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Realty Nepal",
@@ -833,12 +821,22 @@
     },
     {
       "source": "CharKilla",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-sanepa-lalitpur-",
+      "reason": "excluded_or_index"
+    },
+    {
+      "source": "Realty Nepal",
+      "url": "https://www.realtynepal.com/property/furnished-house-for-rent-for-it-office-14152",
+      "reason": "location_unknown"
+    },
+    {
+      "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-dhapakhel-lalitpur-",
       "reason": "publication_date_unknown"
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/furnished-house-for-rent-for-it-office-14152",
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-maharajgung-kathmandu-14135",
       "reason": "location_unknown"
     },
     {
@@ -848,7 +846,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-maharajgung-kathmandu-14135",
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-tripureshwor-kathmandu-14121",
       "reason": "location_unknown"
     },
     {
@@ -858,7 +856,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-tripureshwor-kathmandu-14121",
+      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-panipokhari-kathmandu-14118",
       "reason": "location_unknown"
     },
     {
@@ -868,7 +866,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rent-in-panipokhari-kathmandu-14118",
+      "url": "https://www.realtynepal.com/property/office-space-for-rentsale-in-baneshwor-kathmandu-14106",
       "reason": "location_unknown"
     },
     {
@@ -878,22 +876,12 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-for-rentsale-in-baneshwor-kathmandu-14106",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/multi-purpose-house-for-rent-in-balaju-kathmandu-BA-C-616",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-jawalakhellalitpur-14096",
       "reason": "publication_date_unknown"
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-rent-in-kageshwori-kathmandu--BA-C-601",
+      "url": "https://www.charkilla.com/properties/multi-purpose-house-for-rent-in-balaju-kathmandu-BA-C-616",
       "reason": "location_unknown"
     },
     {
@@ -903,7 +891,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/-in-putalisadak--BA-C-576",
+      "url": "https://www.charkilla.com/properties/commercial-space-rent-in-kageshwori-kathmandu--BA-C-601",
       "reason": "location_unknown"
     },
     {
@@ -913,7 +901,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-jadibuti-kathmandu-BA-C-422",
+      "url": "https://www.charkilla.com/properties/-in-putalisadak--BA-C-576",
       "reason": "location_unknown"
     },
     {
@@ -923,7 +911,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/office-commercial-space-booking-open-in-baneshwor-kathmandu-BA-C-411",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-jadibuti-kathmandu-BA-C-422",
       "reason": "location_unknown"
     },
     {
@@ -933,7 +921,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-kathmandu-BA-C-364",
+      "url": "https://www.charkilla.com/properties/office-commercial-space-booking-open-in-baneshwor-kathmandu-BA-C-411",
       "reason": "location_unknown"
     },
     {
@@ -943,7 +931,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-chandol-BA-CO-015",
+      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-kathmandu-BA-C-364",
       "reason": "location_unknown"
     },
     {
@@ -953,7 +941,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-in-thasikhel-CK-7441",
+      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-chandol-BA-CO-015",
       "reason": "location_unknown"
     },
     {
@@ -963,8 +951,8 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/4bhk-fully-furnished-house-in-sirjansil-marg-CK-7422",
-      "reason": "office_use_unconfirmed"
+      "url": "https://www.charkilla.com/properties/commercial-space-in-thasikhel-CK-7441",
+      "reason": "location_unknown"
     },
     {
       "source": "Realty Nepal",
@@ -973,13 +961,18 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/house-for-rent-CK-7562",
+      "url": "https://www.charkilla.com/properties/4bhk-fully-furnished-house-in-sirjansil-marg-CK-7422",
       "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/furnished-office-space-for-rent-in-sanepa-lalitpur-14008",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "CharKilla",
+      "url": "https://www.charkilla.com/properties/house-for-rent-CK-7562",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -1045,6 +1038,11 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-rent-in-pulchok-13913",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Realty Nepal",
+      "url": "https://www.realtynepal.com/property/office-space-available-for-rent-in-pulchok-lalitpur-13911",
+      "reason": "publication_date_unknown"
     }
   ],
   "sources": [
@@ -1142,7 +1140,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "6 candidate links",
+      "status": "7 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -1154,7 +1152,7 @@
     },
     {
       "source": "Rental Nepal",
-      "status": "20 candidate links",
+      "status": "19 candidate links",
       "pages": 1,
       "errors": []
     },
