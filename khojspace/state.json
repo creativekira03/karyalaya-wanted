@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-09T17:44:21.067374+00:00",
+  "last_run": "2026-12-09T19:20:02.521180+00:00",
   "rejections": {
     "location_unknown": 84,
     "publication_date_unknown": 70,
-    "office_use_unconfirmed": 31,
+    "office_use_unconfirmed": 32,
     "excluded_or_index": 12,
-    "outside_90_days": 1,
+    "outside_90_days": 2,
     "missing_title": 1
   },
   "details": [
@@ -660,6 +660,11 @@
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-bakundol-6282739",
+      "reason": "outside_90_days"
+    },
+    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-house-for-rent-BA-C-478",
       "reason": "publication_date_unknown"
@@ -703,6 +708,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent?page=2",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -1052,7 +1062,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "15 candidate links",
+      "status": "16 candidate links",
       "pages": 1,
       "errors": []
     },
