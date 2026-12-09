@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-09T11:51:51.924998+00:00",
+  "last_run": "2026-12-09T13:55:42.053573+00:00",
   "rejections": {
-    "location_unknown": 80,
-    "fetch_error": 5,
-    "office_use_unconfirmed": 30,
+    "location_unknown": 84,
     "publication_date_unknown": 70,
+    "office_use_unconfirmed": 32,
     "excluded_or_index": 12,
     "outside_90_days": 1,
     "missing_title": 1
@@ -12,7 +11,7 @@
   "details": [
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/flat-for-rent-in-birjung-14342",
+      "url": "https://www.realtynepal.com/property/full-house-for-rent-in-sanobharyang-14357",
       "reason": "location_unknown"
     },
     {
@@ -23,8 +22,7 @@
     {
       "source": "Gharghaderi",
       "url": "https://www.gharghaderi.com/office/9966-house-for-rent-in-patan-lalitpur",
-      "reason": "fetch_error",
-      "detail": "ReadTimeout"
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -39,8 +37,7 @@
     {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/2bhk-flat-for-rent-at-kathmandu-thulo-bharayang-area-353",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "location_unknown"
     },
     {
       "source": "Hamrobazar",
@@ -69,7 +66,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-sunsari-348aa478",
+      "url": "https://tigernivas.com/properties/land-kathmandu-6ed8e8f1",
       "reason": "location_unknown"
     },
     {
@@ -79,7 +76,7 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/flat-for-rent-in-birjung-14342",
+      "url": "https://www.rentalnepal.com/property/full-house-for-rent-in-sanobharyang-14357",
       "reason": "location_unknown"
     },
     {
@@ -89,8 +86,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/multi-storey-property-available-for-rent-in-manbhawan-14338",
-      "reason": "publication_date_unknown"
+      "url": "https://www.realtynepal.com/property/flat-for-rent-in-birjung-14342",
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -115,8 +112,7 @@
     {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/gairigau-house-350",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "location_unknown"
     },
     {
       "source": "Hamrobazar",
@@ -145,12 +141,12 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-kathmandu-6ed8e8f1",
+      "url": "https://tigernivas.com/properties/land-sunsari-348aa478",
       "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/office-space-available-for-rent-14337",
+      "url": "https://www.rentalnepal.com/property/flat-for-rent-in-birjung-14342",
       "reason": "location_unknown"
     },
     {
@@ -165,8 +161,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/office-space-available-for-rent-14337",
-      "reason": "location_unknown"
+      "url": "https://www.realtynepal.com/property/multi-storey-property-available-for-rent-in-manbhawan-14338",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "NepalSpace",
@@ -191,8 +187,7 @@
     {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/grande-futsal-house-334",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "location_unknown"
     },
     {
       "source": "Hamrobazar",
@@ -226,7 +221,7 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
+      "url": "https://www.rentalnepal.com/property/office-space-available-for-rent-14337",
       "reason": "location_unknown"
     },
     {
@@ -236,7 +231,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
+      "url": "https://www.realtynepal.com/property/office-space-available-for-rent-14337",
       "reason": "location_unknown"
     },
     {
@@ -286,7 +281,7 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
+      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
       "reason": "location_unknown"
     },
     {
@@ -296,7 +291,7 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
+      "url": "https://www.realtynepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
       "reason": "location_unknown"
     },
     {
@@ -326,8 +321,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
-      "reason": "publication_date_unknown"
+      "url": "https://www.rentalnepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
+      "reason": "location_unknown"
     },
     {
       "source": "Nawa Niwas",
@@ -341,8 +336,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
-      "reason": "publication_date_unknown"
+      "url": "https://www.realtynepal.com/property/full-furnished-house-for-rent-in-sanepa-14334",
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -376,8 +371,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/commercial-property-for-rent-14329",
-      "reason": "location_unknown"
+      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Property Karobar",
@@ -386,8 +381,8 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/commercial-property-for-rent-14329",
-      "reason": "location_unknown"
+      "url": "https://www.realtynepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "NepalSpace",
@@ -416,7 +411,7 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-in-chandol-14328",
+      "url": "https://www.rentalnepal.com/property/commercial-property-for-rent-14329",
       "reason": "location_unknown"
     },
     {
@@ -426,14 +421,13 @@
     },
     {
       "source": "Realty Nepal",
-      "url": "https://www.realtynepal.com/property/house-for-rent-in-chandol-14328",
+      "url": "https://www.realtynepal.com/property/commercial-property-for-rent-14329",
       "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/house-for-rent-4",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Nepal Niwas",
@@ -457,7 +451,7 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/office-space-for-rent-14324",
+      "url": "https://www.rentalnepal.com/property/house-for-rent-in-chandol-14328",
       "reason": "location_unknown"
     },
     {
@@ -492,8 +486,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/3bhk-apartment-for-rent-14319",
-      "reason": "office_use_unconfirmed"
+      "url": "https://www.rentalnepal.com/property/office-space-for-rent-14324",
+      "reason": "location_unknown"
     },
     {
       "source": "Nawa Niwas",
@@ -532,8 +526,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-suitable-for-resi-or-office-purpose-14318",
-      "reason": "publication_date_unknown"
+      "url": "https://www.rentalnepal.com/property/3bhk-apartment-for-rent-14319",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Property Karobar",
@@ -642,8 +636,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/4-bhk-colony-house-for-rent-14311",
-      "reason": "office_use_unconfirmed"
+      "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-suitable-for-resi-or-office-purpose-14318",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Property Karobar",
@@ -677,8 +671,8 @@
     },
     {
       "source": "Rental Nepal",
-      "url": "https://www.rentalnepal.com/property/house-for-rent-–-office-purpose-14300",
-      "reason": "publication_date_unknown"
+      "url": "https://www.rentalnepal.com/property/4-bhk-colony-house-for-rent-14311",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -689,6 +683,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -1058,7 +1057,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "14 candidate links",
+      "status": "15 candidate links",
       "pages": 1,
       "errors": []
     },
