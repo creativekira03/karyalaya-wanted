@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-09T05:50:45.018520+00:00",
+  "last_run": "2026-12-09T08:03:59.858552+00:00",
   "rejections": {
-    "location_unknown": 83,
+    "location_unknown": 84,
     "publication_date_unknown": 72,
-    "office_use_unconfirmed": 33,
+    "office_use_unconfirmed": 34,
+    "excluded_or_index": 11,
     "outside_90_days": 1,
-    "excluded_or_index": 10,
     "missing_title": 1
   },
   "details": [
@@ -58,6 +58,11 @@
       "source": "Nepal Real Estate Solution",
       "url": "https://realestateinnepal.com/8-ropani-house-for-rent-in-godawari-lalitpur",
       "reason": "office_use_unconfirmed"
+    },
+    {
+      "source": "Everest Realty",
+      "url": "https://everestrealty.com.np/property/558",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Tiger Nivas",
@@ -130,6 +135,11 @@
       "reason": "outside_90_days"
     },
     {
+      "source": "Everest Realty",
+      "url": "https://everestrealty.com.np/property/462",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/land-kathmandu-6ed8e8f1",
       "reason": "location_unknown"
@@ -200,6 +210,11 @@
       "reason": "excluded_or_index"
     },
     {
+      "source": "Everest Realty",
+      "url": "https://everestrealty.com.np/property/461",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/house-kathmandu-b9d15c72",
       "reason": "excluded_or_index"
@@ -257,6 +272,11 @@
     {
       "source": "Nepal Real Estate Solution",
       "url": "https://realestateinnepal.com/8-aana-house-for-rent-in-sanepa-lalitpur",
+      "reason": "office_use_unconfirmed"
+    },
+    {
+      "source": "Everest Realty",
+      "url": "https://everestrealty.com.np/property/560",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -935,11 +955,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/house-for-rent-CK-7562",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-bhimsengola-kathmandu-14001",
       "reason": "publication_date_unknown"
@@ -1075,7 +1090,7 @@
     },
     {
       "source": "CharKilla",
-      "status": "36 candidate links",
+      "status": "35 candidate links",
       "pages": 4,
       "errors": []
     },
@@ -1099,11 +1114,9 @@
     },
     {
       "source": "Everest Realty",
-      "status": "0 candidate links",
+      "status": "4 candidate links",
       "pages": 1,
-      "errors": [
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "errors": []
     },
     {
       "source": "Tiger Nivas",
