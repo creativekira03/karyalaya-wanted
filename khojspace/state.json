@@ -1,9 +1,10 @@
 {
-  "last_run": "2026-12-09T13:55:42.053573+00:00",
+  "last_run": "2026-12-09T15:54:10.131832+00:00",
   "rejections": {
-    "location_unknown": 84,
-    "publication_date_unknown": 70,
-    "office_use_unconfirmed": 32,
+    "location_unknown": 82,
+    "publication_date_unknown": 69,
+    "office_use_unconfirmed": 31,
+    "fetch_error": 3,
     "excluded_or_index": 12,
     "outside_90_days": 1,
     "missing_title": 1
@@ -37,7 +38,8 @@
     {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/2bhk-flat-for-rent-at-kathmandu-thulo-bharayang-area-353",
-      "reason": "location_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Hamrobazar",
@@ -68,11 +70,6 @@
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/land-kathmandu-6ed8e8f1",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Office Space Nepal",
-      "url": "https://www.officespacenepal.com/office_details/office-space-for-rent-at-kupandol-lalitpur",
-      "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -187,7 +184,8 @@
     {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/grande-futsal-house-334",
-      "reason": "location_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Hamrobazar",
@@ -257,7 +255,8 @@
     {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/khumaltar-house-333",
-      "reason": "office_use_unconfirmed"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "CharKilla",
@@ -348,11 +347,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-25-nayabazar-chowk-019e255f3b1d",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668266",
-      "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
@@ -630,6 +624,11 @@
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668266",
+      "reason": "location_unknown"
+    },
+    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-manbhawan-lalitpur-2350-sqft-office-space-BA-C-519",
       "reason": "excluded_or_index"
@@ -660,11 +659,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-house-for-rent-BA-C-478",
       "reason": "publication_date_unknown"
@@ -686,7 +680,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -708,6 +702,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent?page=2",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -1057,7 +1056,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "15 candidate links",
+      "status": "16 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -1111,9 +1110,11 @@
     },
     {
       "source": "Office Space Nepal",
-      "status": "1 candidate links",
+      "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ValueError: robots unavailable/disallowed"
+      ]
     },
     {
       "source": "Rental Nepal",
