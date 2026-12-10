@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-10T14:02:56.972532+00:00",
+  "last_run": "2026-12-10T15:58:11.140828+00:00",
   "rejections": {
-    "location_unknown": 85,
+    "location_unknown": 86,
     "publication_date_unknown": 68,
     "office_use_unconfirmed": 34,
     "excluded_or_index": 12,
@@ -305,6 +305,11 @@
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/3-bhk-commercial-space-for-rent-in-tinkune-13676213",
+      "reason": "location_unknown"
+    },
+    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-mahalaxmisthan-lalitpur-CK-2333",
       "reason": "publication_date_unknown"
@@ -343,11 +348,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-25-nayabazar-chowk-019e255f3b1d",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668268",
-      "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
@@ -435,11 +435,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/premium-commercial-space-for-rent-in-baneshwor-6665131",
-      "reason": "location_unknown"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-sanepa-lalitpur-C-760",
       "reason": "publication_date_unknown"
@@ -473,6 +468,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-18-j8x4j3w-ekantakuna-tikabhairab-rd-karyabinayak-44700-1e5c65aa8552",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/premium-commercial-space-for-rent-in-baneshwor-6665131",
+      "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
@@ -631,8 +631,8 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
-      "reason": "office_use_unconfirmed"
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668268",
+      "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
@@ -671,7 +671,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
       "reason": "office_use_unconfirmed"
     },
     {
@@ -693,6 +693,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -1062,7 +1067,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "14 candidate links",
+      "status": "15 candidate links",
       "pages": 1,
       "errors": []
     },
