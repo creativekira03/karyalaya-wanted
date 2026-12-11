@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-11T03:53:46.278302+00:00",
+  "last_run": "2026-12-11T05:55:39.486005+00:00",
   "rejections": {
-    "location_unknown": 86,
-    "publication_date_unknown": 68,
-    "office_use_unconfirmed": 33,
+    "location_unknown": 85,
+    "publication_date_unknown": 69,
+    "office_use_unconfirmed": 34,
     "excluded_or_index": 10,
     "outside_90_days": 1,
     "missing_title": 1
@@ -21,7 +21,7 @@
     },
     {
       "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9966-house-for-rent-in-patan-lalitpur",
+      "url": "https://www.gharghaderi.com/office/10315-Commercial-Building-For-Rent-At-Pulchowk-Lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9963-Commercial-Space-For-Rent-At-Pulchowk-Lalitpur",
+      "url": "https://www.gharghaderi.com/office/9966-house-for-rent-in-patan-lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9961-29000-Sq.Ft-Building-For-Rent-At-Pulchowk-Lalitpur",
+      "url": "https://www.gharghaderi.com/office/9963-Commercial-Space-For-Rent-At-Pulchowk-Lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -241,7 +241,7 @@
     },
     {
       "source": "Gharghaderi",
-      "url": "https://www.gharghaderi.com/office/9960-2000-Sq.Ft-Office-Space-For-Rent-At-Kupandol-Lalitpur",
+      "url": "https://www.gharghaderi.com/office/9961-29000-Sq.Ft-Building-For-Rent-At-Pulchowk-Lalitpur",
       "reason": "publication_date_unknown"
     },
     {
@@ -293,6 +293,11 @@
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/4bhk-furnished-apartment-for-rent",
       "reason": "office_use_unconfirmed"
+    },
+    {
+      "source": "Gharghaderi",
+      "url": "https://www.gharghaderi.com/office/9960-2000-Sq.Ft-Office-Space-For-Rent-At-Kupandol-Lalitpur",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -685,6 +690,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-imadol-9585980",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/premium-office-space-for-rent-in-bakhundol-lalitpur-BA-C-425",
       "reason": "publication_date_unknown"
@@ -920,11 +930,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-in-thasikhel-CK-7441",
-      "reason": "location_unknown"
-    },
-    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-pulchok-lalitpur-14030",
       "reason": "publication_date_unknown"
@@ -1028,7 +1033,7 @@
     },
     {
       "source": "Gharghaderi",
-      "status": "4 candidate links",
+      "status": "5 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -1052,7 +1057,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "14 candidate links",
+      "status": "15 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -1070,7 +1075,7 @@
     },
     {
       "source": "CharKilla",
-      "status": "34 candidate links",
+      "status": "33 candidate links",
       "pages": 4,
       "errors": []
     },
