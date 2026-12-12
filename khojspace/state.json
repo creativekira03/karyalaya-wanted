@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-12T09:37:50.220807+00:00",
+  "last_run": "2026-12-12T11:20:29.774791+00:00",
   "rejections": {
     "location_unknown": 83,
     "publication_date_unknown": 68,
-    "office_use_unconfirmed": 32,
+    "office_use_unconfirmed": 31,
     "excluded_or_index": 10,
     "missing_title": 2,
-    "outside_90_days": 1
+    "outside_90_days": 1,
+    "fetch_error": 1
   },
   "details": [
     {
@@ -242,7 +243,8 @@
     {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/khumaltar-house-333",
-      "reason": "office_use_unconfirmed"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "CharKilla",
