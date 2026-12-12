@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-12T07:51:09.326587+00:00",
+  "last_run": "2026-12-12T09:37:50.220807+00:00",
   "rejections": {
-    "location_unknown": 84,
+    "location_unknown": 83,
     "publication_date_unknown": 68,
-    "office_use_unconfirmed": 33,
-    "excluded_or_index": 11,
+    "office_use_unconfirmed": 32,
+    "excluded_or_index": 10,
     "missing_title": 2,
     "outside_90_days": 1
   },
@@ -58,11 +58,6 @@
       "source": "Nepal Real Estate Solution",
       "url": "https://realestateinnepal.com/8-ropani-house-for-rent-in-godawari-lalitpur",
       "reason": "office_use_unconfirmed"
-    },
-    {
-      "source": "Everest Realty",
-      "url": "https://everestrealty.com.np/property/558",
-      "reason": "excluded_or_index"
     },
     {
       "source": "Tiger Nivas",
@@ -140,11 +135,6 @@
       "reason": "outside_90_days"
     },
     {
-      "source": "Everest Realty",
-      "url": "https://everestrealty.com.np/property/462",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/land-kathmandu-6ed8e8f1",
       "reason": "location_unknown"
@@ -208,11 +198,6 @@
       "source": "Nepal Real Estate Solution",
       "url": "https://realestateinnepal.com/3bhk-apartment-for-rent-in-sanepa-lalitpur-2500-per-month",
       "reason": "excluded_or_index"
-    },
-    {
-      "source": "Everest Realty",
-      "url": "https://everestrealty.com.np/property/461",
-      "reason": "location_unknown"
     },
     {
       "source": "Tiger Nivas",
@@ -1094,9 +1079,11 @@
     },
     {
       "source": "Everest Realty",
-      "status": "3 candidate links",
+      "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ValueError: robots unavailable/disallowed"
+      ]
     },
     {
       "source": "Tiger Nivas",
