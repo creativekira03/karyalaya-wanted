@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-13T19:27:25.411875+00:00",
+  "last_run": "2026-12-13T21:13:53.890783+00:00",
   "rejections": {
-    "location_unknown": 84,
+    "location_unknown": 83,
     "publication_date_unknown": 68,
     "office_use_unconfirmed": 35,
     "excluded_or_index": 11,
     "missing_title": 2,
-    "outside_90_days": 1
+    "outside_90_days": 1,
+    "fetch_error": 1
   },
   "details": [
     {
@@ -672,7 +673,8 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/beautiful-apartment-in-suryabinayak-bhaktapur-14320",
-      "reason": "location_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Realty Nepal",
