@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-16T18:56:05.074032+00:00",
+  "last_run": "2026-12-16T20:53:35.457073+00:00",
   "rejections": {
-    "location_unknown": 87,
-    "office_use_unconfirmed": 34,
+    "location_unknown": 83,
+    "office_use_unconfirmed": 33,
     "publication_date_unknown": 69,
     "excluded_or_index": 12,
     "missing_title": 2,
-    "outside_90_days": 4
+    "outside_90_days": 1,
+    "fetch_error": 1
   },
   "details": [
     {
@@ -137,7 +138,8 @@
     {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/462",
-      "reason": "office_use_unconfirmed"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Tiger Nivas",
@@ -401,8 +403,8 @@
     },
     {
       "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668269",
-      "reason": "location_unknown"
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -445,11 +447,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-kupandol-6671398",
-      "reason": "outside_90_days"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-sanepa-lalitpur-C-760",
       "reason": "publication_date_unknown"
@@ -490,11 +487,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/premium-commercial-space-for-rent-in-baneshwor-6665131",
-      "reason": "location_unknown"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-gwarko-lalitpur-office-space-near-royal-tulip-hotel-C-758",
       "reason": "publication_date_unknown"
@@ -528,11 +520,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-25-64db61e42d37",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/office-space-for-rent-in-patan-6680853",
-      "reason": "outside_90_days"
     },
     {
       "source": "CharKilla",
@@ -575,11 +562,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-pulchowk-6674548",
-      "reason": "outside_90_days"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/-commercial-space-rent-in-tachikhel-lalitpur--BA-C-561",
       "reason": "publication_date_unknown"
@@ -613,11 +595,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-4-f072-44705-nepal-88d66595bc35",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668266",
-      "reason": "location_unknown"
     },
     {
       "source": "CharKilla",
@@ -655,11 +632,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-baneshwor-6668268",
-      "reason": "location_unknown"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-manbhawan-lalitpur-2350-sqft-office-space-BA-C-519",
       "reason": "excluded_or_index"
@@ -688,11 +660,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-m84x3vx-e4cc71ae6702",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -1097,7 +1064,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "14 candidate links",
+      "status": "7 candidate links",
       "pages": 1,
       "errors": []
     },
