@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-16T02:53:28.154796+00:00",
+  "last_run": "2026-12-16T04:54:47.098639+00:00",
   "rejections": {
     "location_unknown": 85,
-    "publication_date_unknown": 66,
-    "office_use_unconfirmed": 32,
-    "excluded_or_index": 11,
+    "publication_date_unknown": 67,
+    "office_use_unconfirmed": 34,
+    "fetch_error": 1,
+    "excluded_or_index": 12,
     "missing_title": 2,
-    "fetch_error": 2
+    "outside_90_days": 1
   },
   "details": [
     {
@@ -42,7 +43,8 @@
     {
       "source": "Hamrobazar",
       "url": "https://hamrobazaar.com/detail/for-rent-office-space/office-space-satdobato-in-jy-ur/BE2DE05E-ACAD-4B65-9B11-FA413BD4F791",
-      "reason": "publication_date_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "CharKilla",
@@ -53,6 +55,11 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-baneshwor",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Nepal Real Estate Solution",
+      "url": "https://realestateinnepal.com/8-ropani-house-for-rent-in-godawari-lalitpur",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Everest Realty",
@@ -125,6 +132,11 @@
       "reason": "office_use_unconfirmed"
     },
     {
+      "source": "Nepal Real Estate Solution",
+      "url": "https://realestateinnepal.com/premium-office-space-for-rent-in-bakhundol-lalitpur",
+      "reason": "outside_90_days"
+    },
+    {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/462",
       "reason": "office_use_unconfirmed"
@@ -195,6 +207,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Nepal Real Estate Solution",
+      "url": "https://realestateinnepal.com/3bhk-apartment-for-rent-in-sanepa-lalitpur-2500-per-month",
+      "reason": "excluded_or_index"
+    },
+    {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/461",
       "reason": "location_unknown"
@@ -258,6 +275,11 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-pulchowk-3",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Nepal Real Estate Solution",
+      "url": "https://realestateinnepal.com/2-ropani-house-for-rent-in-sanepa-height-lalitpur",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Everest Realty",
@@ -527,8 +549,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur-2",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -563,8 +584,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/house-for-rent-7",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -1085,11 +1105,9 @@
     },
     {
       "source": "Nepal Real Estate Solution",
-      "status": "0 candidate links",
+      "status": "4 candidate links",
       "pages": 1,
-      "errors": [
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "errors": []
     },
     {
       "source": "Everest Realty",
