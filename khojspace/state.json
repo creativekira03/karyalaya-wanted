@@ -1,14 +1,27 @@
 {
-  "last_run": "2026-12-17T13:04:36.261700+00:00",
+  "last_run": "2026-12-17T14:57:21.063204+00:00",
   "rejections": {
+    "fetch_error": 4,
     "location_unknown": 82,
-    "office_use_unconfirmed": 34,
+    "office_use_unconfirmed": 29,
     "publication_date_unknown": 68,
-    "excluded_or_index": 12,
+    "excluded_or_index": 11,
     "missing_title": 2,
     "outside_90_days": 1
   },
   "details": [
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-imadol-14188427",
+      "reason": "fetch_error",
+      "detail": "ValueError"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/commercial-space-for-rent-in-pulchowk-11898998",
+      "reason": "fetch_error",
+      "detail": "ValueError"
+    },
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/house-sale-in-bhangal-best-real-state-14364",
@@ -28,11 +41,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/kathmandu/office-space-for-rent",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/rent/lalitpur/flat",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Leaf Property Hub",
@@ -70,6 +78,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Office Space Nepal",
+      "url": "https://www.officespacenepal.com/office_details/office-space-for-rent-at-kupandol-lalitpur",
+      "reason": "publication_date_unknown"
+    },
+    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-foe-rent-in-panipokhari-14359",
       "reason": "location_unknown"
@@ -98,11 +111,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/lalitpur/office-space-for-rent",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/rent/lalitpur/room",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Leaf Property Hub",
@@ -136,8 +144,9 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-bhaktapur-bacbcdbd",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/house-kathmandu-56be396e",
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Rental Nepal",
@@ -175,11 +184,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/rent/lalitpur/apartment",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/grande-futsal-house-334",
       "reason": "location_unknown"
@@ -211,7 +215,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-56be396e",
+      "url": "https://tigernivas.com/properties/house-bhaktapur-bacbcdbd",
       "reason": "excluded_or_index"
     },
     {
@@ -248,11 +252,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/kaski/office-space-for-rent",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/rent/lalitpur/house",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Leaf Property Hub",
@@ -390,11 +389,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commerical-space-for-rent-in-bhaisepati-complex--CK-1019",
       "reason": "publication_date_unknown"
@@ -467,7 +461,8 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/4000sq-ft-commercial-building-for-rent",
-      "reason": "publication_date_unknown"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Nepal Niwas",
@@ -1052,9 +1047,11 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "7 candidate links",
+      "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ValueError: robots unavailable/disallowed"
+      ]
     },
     {
       "source": "Leaf Property Hub",
@@ -1106,11 +1103,9 @@
     },
     {
       "source": "Office Space Nepal",
-      "status": "0 candidate links",
+      "status": "1 candidate links",
       "pages": 1,
-      "errors": [
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "errors": []
     },
     {
       "source": "Rental Nepal",
