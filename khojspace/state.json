@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-18T08:58:57.387444+00:00",
+  "last_run": "2026-12-18T10:53:50.424737+00:00",
   "rejections": {
-    "location_unknown": 81,
-    "fetch_error": 2,
-    "publication_date_unknown": 69,
+    "location_unknown": 82,
     "office_use_unconfirmed": 34,
+    "publication_date_unknown": 69,
     "excluded_or_index": 12,
     "missing_title": 2,
     "outside_90_days": 1
@@ -18,8 +17,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur",
-      "reason": "fetch_error",
-      "detail": "ReadTimeout"
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Gharghaderi",
@@ -143,7 +141,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-56be396e",
+      "url": "https://tigernivas.com/properties/house-bhaktapur-bacbcdbd",
       "reason": "excluded_or_index"
     },
     {
@@ -218,7 +216,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-bhaktapur-bacbcdbd",
+      "url": "https://tigernivas.com/properties/house-kathmandu-56be396e",
       "reason": "excluded_or_index"
     },
     {
@@ -275,11 +273,6 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-pulchowk-3",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Nepal Real Estate Solution",
-      "url": "https://realestateinnepal.com/2-ropani-house-for-rent-in-sanepa-height-lalitpur",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Everest Realty",
@@ -412,11 +405,6 @@
       "reason": "office_use_unconfirmed"
     },
     {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
-      "reason": "location_unknown"
-    },
-    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-baluwater-14350",
       "reason": "location_unknown"
@@ -460,6 +448,11 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-lagankhel",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -704,8 +697,7 @@
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/commercial-space-for-rent-–-tinkunekoteshwor-14262",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "location_unknown"
     },
     {
       "source": "NepalSpace",
@@ -1101,7 +1093,7 @@
     },
     {
       "source": "Nepal Real Estate Solution",
-      "status": "4 candidate links",
+      "status": "3 candidate links",
       "pages": 1,
       "errors": []
     },
