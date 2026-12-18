@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-18T18:58:49.209004+00:00",
+  "last_run": "2026-12-18T20:49:08.889844+00:00",
   "rejections": {
     "location_unknown": 78,
     "publication_date_unknown": 60,
-    "office_use_unconfirmed": 18,
+    "office_use_unconfirmed": 17,
     "excluded_or_index": 11,
     "missing_title": 2
   },
@@ -377,11 +377,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-18-j8x4j3w-ekantakuna-tikabhairab-rd-karyabinayak-44700-1e5c65aa8552",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-satdobato-14544726",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -901,7 +896,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "9 candidate links",
+      "status": "8 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -959,9 +954,7 @@
       "source": "Office Space Nepal",
       "status": "0 candidate links",
       "pages": 1,
-      "errors": [
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "errors": []
     },
     {
       "source": "Rental Nepal",
