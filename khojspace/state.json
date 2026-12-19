@@ -1,11 +1,10 @@
 {
-  "last_run": "2026-12-19T14:43:46.255794+00:00",
+  "last_run": "2026-12-19T16:47:38.600452+00:00",
   "rejections": {
     "location_unknown": 82,
     "office_use_unconfirmed": 34,
-    "publication_date_unknown": 68,
+    "publication_date_unknown": 69,
     "excluded_or_index": 13,
-    "fetch_error": 1,
     "missing_title": 2,
     "outside_90_days": 1
   },
@@ -93,8 +92,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur-2",
-      "reason": "fetch_error",
-      "detail": "ReadTimeout"
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Gharghaderi",
