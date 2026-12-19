@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-19T06:59:56.567417+00:00",
+  "last_run": "2026-12-19T08:50:23.318042+00:00",
   "rejections": {
     "location_unknown": 82,
     "office_use_unconfirmed": 34,
-    "publication_date_unknown": 69,
+    "publication_date_unknown": 68,
     "excluded_or_index": 13,
     "missing_title": 2,
     "outside_90_days": 1
@@ -68,11 +68,6 @@
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/house-kaski-e0f25edc",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Office Space Nepal",
-      "url": "https://www.officespacenepal.com/office_details/office-space-for-rent-at-kupandol-lalitpur",
-      "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -1116,9 +1111,11 @@
     },
     {
       "source": "Office Space Nepal",
-      "status": "1 candidate links",
+      "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ValueError: robots unavailable/disallowed"
+      ]
     },
     {
       "source": "Rental Nepal",
