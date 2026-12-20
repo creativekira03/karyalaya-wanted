@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-20T10:44:05.888981+00:00",
+  "last_run": "2026-12-20T12:59:34.212508+00:00",
   "rejections": {
     "location_unknown": 84,
-    "office_use_unconfirmed": 34,
+    "office_use_unconfirmed": 33,
     "publication_date_unknown": 69,
-    "excluded_or_index": 14,
+    "excluded_or_index": 16,
     "missing_title": 2,
     "outside_90_days": 1
   },
@@ -271,8 +271,8 @@
     },
     {
       "source": "Everest Realty",
-      "url": "https://everestrealty.com.np/property/577",
-      "reason": "location_unknown"
+      "url": "https://everestrealty.com.np/property/588",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Tiger Nivas",
@@ -325,6 +325,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Everest Realty",
+      "url": "https://everestrealty.com.np/property/586",
+      "reason": "excluded_or_index"
+    },
+    {
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/house-kaski-ba2b3c57",
       "reason": "excluded_or_index"
@@ -367,6 +372,11 @@
     {
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-naxal-10",
+      "reason": "location_unknown"
+    },
+    {
+      "source": "Everest Realty",
+      "url": "https://everestrealty.com.np/property/585",
       "reason": "location_unknown"
     },
     {
@@ -440,11 +450,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-sanepa-lalitpur-C-760",
       "reason": "publication_date_unknown"
@@ -478,11 +483,6 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-18-j8x4j3w-ekantakuna-tikabhairab-rd-karyabinayak-44700-1e5c65aa8552",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Ghar Bhada",
-      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-14436151",
-      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -946,13 +946,18 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/fully-furnished-house-for-rent-CK-7847",
-      "reason": "location_unknown"
+      "url": "https://www.charkilla.com/properties/fully-furnished-1bhk-studio-apartment-for-rent-in-sanepa-lalitpur-CK-7852",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-pulchok-lalitpur-14030",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "CharKilla",
+      "url": "https://www.charkilla.com/properties/fully-furnished-house-for-rent-CK-7847",
+      "reason": "location_unknown"
     },
     {
       "source": "Realty Nepal",
@@ -1077,7 +1082,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "9 candidate links",
+      "status": "7 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -1095,7 +1100,7 @@
     },
     {
       "source": "CharKilla",
-      "status": "34 candidate links",
+      "status": "35 candidate links",
       "pages": 4,
       "errors": []
     },
@@ -1119,7 +1124,7 @@
     },
     {
       "source": "Everest Realty",
-      "status": "4 candidate links",
+      "status": "6 candidate links",
       "pages": 1,
       "errors": []
     },
