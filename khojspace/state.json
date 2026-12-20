@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-20T07:02:54.399735+00:00",
+  "last_run": "2026-12-20T08:52:56.150416+00:00",
   "rejections": {
     "location_unknown": 83,
-    "fetch_error": 2,
-    "publication_date_unknown": 66,
-    "office_use_unconfirmed": 31,
-    "excluded_or_index": 13,
+    "office_use_unconfirmed": 33,
+    "publication_date_unknown": 69,
+    "excluded_or_index": 14,
     "missing_title": 2,
-    "outside_90_days": 1
+    "outside_90_days": 1,
+    "fetch_error": 1
   },
   "details": [
     {
@@ -18,8 +18,7 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur",
-      "reason": "fetch_error",
-      "detail": "ReadTimeout"
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Gharghaderi",
@@ -278,8 +277,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kathmandu-56be396e",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/land-kathmandu-6ed8e8f1",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -328,8 +327,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/land-kathmandu-6ed8e8f1",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-kaski-ba2b3c57",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -373,8 +372,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
-      "reason": "location_unknown"
+      "url": "https://tigernivas.com/properties/house-kathmandu-56be396e",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Rental Nepal",
@@ -412,6 +411,11 @@
       "reason": "office_use_unconfirmed"
     },
     {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-baluwater-14350",
       "reason": "location_unknown"
@@ -435,6 +439,11 @@
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-18-bhaisepati-karyabinayak-5f1e8d26e0cd",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-12753882",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -472,6 +481,11 @@
       "reason": "publication_date_unknown"
     },
     {
+      "source": "Ghar Bhada",
+      "url": "https://ghar-bhada.com/property/2-bhk-flat-for-rent-in-dhapakhel-14436151",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-gwarko-lalitpur-office-space-near-royal-tulip-hotel-C-758",
       "reason": "publication_date_unknown"
@@ -480,11 +494,6 @@
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/residential-house-for-rent-nakhudole",
       "reason": "office_use_unconfirmed"
-    },
-    {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
-      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -524,6 +533,11 @@
     {
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-new-baneshwor-13",
+      "reason": "location_unknown"
+    },
+    {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
       "reason": "location_unknown"
     },
     {
@@ -634,8 +648,7 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Property Karobar",
@@ -673,6 +686,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/4500-sqft-commercial-property-for-rent-in-ekantakuna-lalitpur",
+      "reason": "publication_date_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent",
       "reason": "location_unknown"
@@ -685,12 +703,18 @@
     {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/3bhk-apartment-for-rent-14319",
-      "reason": "office_use_unconfirmed"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/commercial-space-for-rent-–-tinkunekoteshwor-14262",
       "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/3-ropani-land-for-sale-in-bakhundol-height-lalitpur-12",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -1012,12 +1036,9 @@
     },
     {
       "source": "NepalSpace",
-      "status": "14 candidate links",
+      "status": "16 candidate links",
       "pages": 8,
-      "errors": [
-        "ReadTimeout: HTTPSConnectionPool(host='nepalspace.com', port=443): Read timed out. (read timeout=5)",
-        "ReadTimeout: HTTPSConnectionPool(host='nepalspace.com', port=443): Read timed out. (read timeout=5)"
-      ]
+      "errors": []
     },
     {
       "source": "NiceHomes",
@@ -1053,7 +1074,7 @@
     },
     {
       "source": "Ghar Bhada",
-      "status": "7 candidate links",
+      "status": "9 candidate links",
       "pages": 1,
       "errors": []
     },
@@ -1101,7 +1122,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "9 candidate links",
+      "status": "10 candidate links",
       "pages": 1,
       "errors": []
     },
