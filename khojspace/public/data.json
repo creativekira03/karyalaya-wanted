@@ -17,7 +17,7 @@
       "date_reported": "2026-12-20T13:51:07Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-20T14:56:23.527382+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-20T14:56:23.527382+00:00",
@@ -42,7 +42,7 @@
       "date_reported": "2026-12-20T13:49:41Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-20T14:56:23.527382+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-20T14:56:23.527382+00:00",
@@ -67,7 +67,7 @@
       "date_reported": "2026-12-19T12:25:07Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-19T12:57:22.079314+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-19T12:57:22.079314+00:00",
@@ -92,7 +92,7 @@
       "date_reported": "2026-12-19T11:55:26.316Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-19T12:57:22.079314+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-19T12:57:22.079314+00:00",
@@ -117,7 +117,7 @@
       "date_reported": "2026-12-15T00:00:00Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-15T08:11:14.072708+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-15T08:11:14.072708+00:00",
@@ -142,7 +142,7 @@
       "date_reported": "2026-12-14T13:03:06.065Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-14T14:05:18.659385+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-14T14:05:18.659385+00:00",
@@ -167,7 +167,7 @@
       "date_reported": "2026-12-11T12:05:52.388Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-11T13:55:11.020334+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-11T13:55:11.020334+00:00",
@@ -192,7 +192,7 @@
       "date_reported": "2026-12-10T12:18:44.525Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-10T14:02:56.972532+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-10T14:02:56.972532+00:00",
@@ -217,7 +217,7 @@
       "date_reported": "2026-12-09T06:58:05.000Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-11T03:53:46.278302+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": []
     },
     {
@@ -237,7 +237,7 @@
       "date_reported": "2026-12-09T06:25:08.000Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-11T03:53:46.278302+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": []
     },
     {
@@ -257,7 +257,7 @@
       "date_reported": "2026-12-03T12:15:16.989Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-03T14:30:31.584439+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-03T14:30:31.584439+00:00",
@@ -282,7 +282,7 @@
       "date_reported": "2026-12-02T12:51:44.606Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-02T16:30:26.270784+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-02T16:30:26.270784+00:00",
@@ -307,7 +307,7 @@
       "date_reported": "2026-11-24T16:29:32Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-02T07:51:38.011685+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-02T07:51:38.011685+00:00",
@@ -332,7 +332,7 @@
       "date_reported": "2026-11-22T09:42:58.369Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -357,7 +357,7 @@
       "date_reported": "2026-11-19T15:45:30.014Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -382,7 +382,7 @@
       "date_reported": "2026-11-19T15:14:24.338Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -407,7 +407,7 @@
       "date_reported": "2026-11-17T11:04:03.872Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -432,7 +432,7 @@
       "date_reported": "2026-10-29T10:50:59.575Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -457,7 +457,7 @@
       "date_reported": "2026-10-10T17:24:23.348Z",
       "date_observed": "2026-12-21",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-20T21:02:35.138237+00:00",
+      "lastSeen": "2026-12-20T22:55:17.645107+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -467,6 +467,152 @@
     }
   ],
   "history": [
+    {
+      "date": "2026-12-20T22:55:17.645107+00:00",
+      "checked": 220,
+      "accepted": 19,
+      "new": 0,
+      "sources": [
+        {
+          "source": "Realty Nepal",
+          "status": "50 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "NepalSpace",
+          "status": "10 candidate links",
+          "pages": 8,
+          "errors": [
+            "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          ]
+        },
+        {
+          "source": "NiceHomes",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": [
+            "HTTPError: 403 Client Error: Forbidden for url: https://nicehomes.com.np/rent/?location=Lalitpur"
+          ]
+        },
+        {
+          "source": "Gharghaderi",
+          "status": "5 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Basobaas",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Khojdeu",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nepal Niwas",
+          "status": "19 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Ghar Bhada",
+          "status": "12 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Leaf Property Hub",
+          "status": "4 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Hamrobazar",
+          "status": "3 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "CharKilla",
+          "status": "35 candidate links",
+          "pages": 4,
+          "errors": []
+        },
+        {
+          "source": "SastoRent",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Property Door Key",
+          "status": "12 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nepal Real Estate Solution",
+          "status": "3 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Everest Realty",
+          "status": "6 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Tiger Nivas",
+          "status": "10 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Office Space Nepal",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": [
+            "ValueError: robots unavailable/disallowed"
+          ]
+        },
+        {
+          "source": "Rental Nepal",
+          "status": "19 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nawa Niwas",
+          "status": "18 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Property Karobar",
+          "status": "13 candidate links",
+          "pages": 1,
+          "errors": []
+        }
+      ],
+      "rejections": {
+        "location_unknown": 83,
+        "office_use_unconfirmed": 34,
+        "publication_date_unknown": 65,
+        "excluded_or_index": 16,
+        "missing_title": 2,
+        "outside_90_days": 1
+      },
+      "discovered": 220
+    },
     {
       "date": "2026-12-20T21:02:35.138237+00:00",
       "checked": 224,
@@ -5951,149 +6097,7 @@
         "excluded_or_index": 10
       },
       "discovered": 211
-    },
-    {
-      "date": "2026-12-17T14:57:21.063204+00:00",
-      "checked": 206,
-      "accepted": 13,
-      "new": 0,
-      "sources": [
-        {
-          "source": "Realty Nepal",
-          "status": "50 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "NepalSpace",
-          "status": "16 candidate links",
-          "pages": 8,
-          "errors": []
-        },
-        {
-          "source": "NiceHomes",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": [
-            "HTTPError: 403 Client Error: Forbidden for url: https://nicehomes.com.np/rent/?location=Lalitpur"
-          ]
-        },
-        {
-          "source": "Gharghaderi",
-          "status": "5 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Basobaas",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Khojdeu",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Nepal Niwas",
-          "status": "19 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Ghar Bhada",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": [
-            "ValueError: robots unavailable/disallowed"
-          ]
-        },
-        {
-          "source": "Leaf Property Hub",
-          "status": "4 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Hamrobazar",
-          "status": "3 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "CharKilla",
-          "status": "33 candidate links",
-          "pages": 4,
-          "errors": []
-        },
-        {
-          "source": "SastoRent",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Property Door Key",
-          "status": "12 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Nepal Real Estate Solution",
-          "status": "4 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Everest Realty",
-          "status": "4 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Tiger Nivas",
-          "status": "8 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Office Space Nepal",
-          "status": "1 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Rental Nepal",
-          "status": "19 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Nawa Niwas",
-          "status": "16 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Property Karobar",
-          "status": "13 candidate links",
-          "pages": 1,
-          "errors": []
-        }
-      ],
-      "rejections": {
-        "fetch_error": 4,
-        "location_unknown": 82,
-        "office_use_unconfirmed": 29,
-        "publication_date_unknown": 68,
-        "excluded_or_index": 11,
-        "missing_title": 2,
-        "outside_90_days": 1
-      },
-      "discovered": 210
     }
   ],
-  "updated_at": "2026-12-20T21:02:35.138237+00:00"
+  "updated_at": "2026-12-20T22:55:17.645107+00:00"
 }
