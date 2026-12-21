@@ -1,12 +1,13 @@
 {
-  "last_run": "2026-12-21T03:00:27.936500+00:00",
+  "last_run": "2026-12-21T05:09:58.005314+00:00",
   "rejections": {
-    "location_unknown": 85,
-    "office_use_unconfirmed": 35,
-    "publication_date_unknown": 68,
-    "excluded_or_index": 16,
+    "location_unknown": 77,
+    "office_use_unconfirmed": 36,
+    "publication_date_unknown": 69,
+    "fetch_error": 1,
     "missing_title": 2,
-    "outside_90_days": 1
+    "outside_90_days": 1,
+    "excluded_or_index": 15
   },
   "details": [
     {
@@ -62,7 +63,8 @@
     {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/558",
-      "reason": "excluded_or_index"
+      "reason": "fetch_error",
+      "detail": "ConnectionError"
     },
     {
       "source": "Tiger Nivas",
@@ -70,9 +72,19 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Office Space Nepal",
+      "url": "https://www.officespacenepal.com/office_details/office-space-for-rent-at-kupandol-lalitpur",
+      "reason": "publication_date_unknown"
+    },
+    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-foe-rent-in-panipokhari-14359",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/land-for-rent-khumaltar-lalitpur-cmxwsf6jw001708jjw3r3181a",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Property Karobar",
@@ -145,11 +157,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-dharmeshwar-lalitpur-cmxsw26xt001307l0u1y6xfyd",
-      "reason": "excluded_or_index"
-    },
-    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/1bhk-flat-for-rent-in-bagdol-lalitpur2320",
       "reason": "office_use_unconfirmed"
@@ -220,6 +227,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-dharmeshwar-lalitpur-cmxsw26xt001307l0u1y6xfyd",
+      "reason": "excluded_or_index"
+    },
+    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/2bhk-flat-for-rent-in-nakhu-lalitpur2316",
       "reason": "office_use_unconfirmed"
@@ -280,11 +292,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-nakhudol-lalitpur-cmxltnvmy001j08lcw8qpacio",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/1bhk-flat-for-rent-in-ranibu-thasikhel-lalitpur",
       "reason": "office_use_unconfirmed"
@@ -336,8 +343,8 @@
     },
     {
       "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/office-for-rent-lubhoo-bus-park-lalitpur-cmxj6l9la002r08lfkw8zd5go",
-      "reason": "excluded_or_index"
+      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-nakhudol-lalitpur-cmxltnvmy001j08lcw8qpacio",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Property Karobar",
@@ -383,6 +390,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/office-space-for-rent-in-kalanki-14353",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/office-for-rent-lubhoo-bus-park-lalitpur-cmxj6l9la002r08lfkw8zd5go",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Property Karobar",
@@ -495,11 +507,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/land-for-rent-tasinchok-lalitpur-cmx64xy9d001y08l7h5cyq4ts",
-      "reason": "excluded_or_index"
-    },
-    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/semi-furnished-apartment-for-rent-in-balkumari-lalitpur",
       "reason": "office_use_unconfirmed"
@@ -543,6 +550,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-bishalnagar-kathmandu-14336",
       "reason": "location_unknown"
+    },
+    {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/land-for-rent-tasinchok-lalitpur-cmx64xy9d001y08l7h5cyq4ts",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Property Karobar",
@@ -625,11 +637,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/godown-for-rent-satdobato-lalitpur-cmwqeohfs000307jr4rlm83og",
-      "reason": "excluded_or_index"
-    },
-    {
       "source": "Property Karobar",
       "url": "https://www.propertykarobar.com/2bhk-furnished-apartment-on-rent-in-dhobighat-lalitpur",
       "reason": "office_use_unconfirmed"
@@ -658,6 +665,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/house-for-rent-in-bakundol-for-office-and-residential-purpose-14333",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/godown-for-rent-satdobato-lalitpur-cmwqeohfs000307jr4rlm83og",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Property Karobar",
@@ -760,11 +772,6 @@
       "reason": "location_unknown"
     },
     {
-      "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-chibahal-lalitpur-cmuze178o000r06lbk5zluhfg",
-      "reason": "excluded_or_index"
-    },
-    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-sanepa-lalitpur-14260",
       "reason": "publication_date_unknown"
@@ -786,8 +793,8 @@
     },
     {
       "source": "Nawa Niwas",
-      "url": "https://www.nawaniwas.com/listing/godown-for-rent-chakupat-lalitpur-cmuzdg7ch000106lbnka8qqlj",
-      "reason": "office_use_unconfirmed"
+      "url": "https://www.nawaniwas.com/listing/shutter-for-rent-chibahal-lalitpur-cmuze178o000r06lbk5zluhfg",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Realty Nepal",
@@ -808,6 +815,11 @@
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/office-space-for-rent-in-satdobato-lalitpur-12806",
       "reason": "publication_date_unknown"
+    },
+    {
+      "source": "Nawa Niwas",
+      "url": "https://www.nawaniwas.com/listing/godown-for-rent-chakupat-lalitpur-cmuzdg7ch000106lbnka8qqlj",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -876,8 +888,8 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-house-for-rent-in-anamnagar-BA-C-688",
-      "reason": "location_unknown"
+      "url": "https://www.charkilla.com/properties/fully-furnished-1bhk-studio-apartment-for-rent-in-sanepa-lalitpur-CK-7852",
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "Realty Nepal",
@@ -886,7 +898,7 @@
     },
     {
       "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/multi-purpose-house-for-rent-in-balaju-kathmandu-BA-C-616",
+      "url": "https://www.charkilla.com/properties/fully-furnished-house-for-rent-CK-7847",
       "reason": "location_unknown"
     },
     {
@@ -895,18 +907,8 @@
       "reason": "location_unknown"
     },
     {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-rent-in-kageshwori-kathmandu--BA-C-601",
-      "reason": "location_unknown"
-    },
-    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rentsale-in-baneshwor-kathmandu-14106",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/-in-putalisadak--BA-C-576",
       "reason": "location_unknown"
     },
     {
@@ -915,18 +917,8 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-jadibuti-kathmandu-BA-C-422",
-      "reason": "location_unknown"
-    },
-    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-tripureshor-kathmandu-14085",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/office-commercial-space-booking-open-in-baneshwor-kathmandu-BA-C-411",
       "reason": "location_unknown"
     },
     {
@@ -935,18 +927,8 @@
       "reason": "location_unknown"
     },
     {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/commercial-space-for-rent-in-kathmandu-BA-C-364",
-      "reason": "location_unknown"
-    },
-    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-naxal-kathmandu-14059",
-      "reason": "location_unknown"
-    },
-    {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/office-space-for-rent-in-chandol-BA-CO-015",
       "reason": "location_unknown"
     },
     {
@@ -955,19 +937,9 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/fully-furnished-1bhk-studio-apartment-for-rent-in-sanepa-lalitpur-CK-7852",
-      "reason": "office_use_unconfirmed"
-    },
-    {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-pulchok-lalitpur-14030",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "CharKilla",
-      "url": "https://www.charkilla.com/properties/fully-furnished-house-for-rent-CK-7847",
-      "reason": "location_unknown"
     },
     {
       "source": "Realty Nepal",
@@ -1110,9 +1082,11 @@
     },
     {
       "source": "CharKilla",
-      "status": "35 candidate links",
-      "pages": 4,
-      "errors": []
+      "status": "27 candidate links",
+      "pages": 3,
+      "errors": [
+        "ReadTimeout: HTTPSConnectionPool(host='www.charkilla.com', port=443): Read timed out. (read timeout=12)"
+      ]
     },
     {
       "source": "SastoRent",
@@ -1146,11 +1120,9 @@
     },
     {
       "source": "Office Space Nepal",
-      "status": "0 candidate links",
+      "status": "1 candidate links",
       "pages": 1,
-      "errors": [
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "errors": []
     },
     {
       "source": "Rental Nepal",
@@ -1160,7 +1132,7 @@
     },
     {
       "source": "Nawa Niwas",
-      "status": "18 candidate links",
+      "status": "19 candidate links",
       "pages": 1,
       "errors": []
     },
