@@ -1,81 +1,6 @@
 {
   "properties": [
     {
-      "posted_time": "2026-12-20T13:51:07+00:00",
-      "id": "ff7b5f4e715009f2ceba",
-      "url": "https://ghar-bhada.com/property/1-bhk-commercial-space-for-rent-in-jwagal-14779221",
-      "title": "Office space in Lalitpur",
-      "area": "Lalitpur",
-      "source": "Ghar Bhada",
-      "rent": 30000,
-      "rooms": null,
-      "distance": 2.83,
-      "phones": [],
-      "images": [],
-      "posted_earliest": "2026-12-20",
-      "posted_latest": "2026-12-20",
-      "date_reported": "2026-12-20T13:51:07Z",
-      "date_observed": "2026-12-22",
-      "firstSeen": "2026-12-20T14:56:23.527382+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
-      "prices": [
-        {
-          "date": "2026-12-20T14:56:23.527382+00:00",
-          "rent": 30000
-        }
-      ]
-    },
-    {
-      "posted_time": "2026-12-20T13:49:41+00:00",
-      "id": "ef9b32489c73144daf4c",
-      "url": "https://ghar-bhada.com/property/1-bhk-commercial-space-for-rent-in-jwagal-lalitpur-14779222",
-      "title": "Office space in Lalitpur",
-      "area": "Lalitpur",
-      "source": "Ghar Bhada",
-      "rent": 40000,
-      "rooms": null,
-      "distance": 2.83,
-      "phones": [],
-      "images": [],
-      "posted_earliest": "2026-12-20",
-      "posted_latest": "2026-12-20",
-      "date_reported": "2026-12-20T13:49:41Z",
-      "date_observed": "2026-12-22",
-      "firstSeen": "2026-12-20T14:56:23.527382+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
-      "prices": [
-        {
-          "date": "2026-12-20T14:56:23.527382+00:00",
-          "rent": 40000
-        }
-      ]
-    },
-    {
-      "posted_time": "2026-12-19T12:25:07+00:00",
-      "id": "64812db07ee7f16c8aab",
-      "url": "https://ghar-bhada.com/property/3-bhk-commercial-space-for-rent-in-jwagal-9137528",
-      "title": "Office space in Lalitpur",
-      "area": "Lalitpur",
-      "source": "Ghar Bhada",
-      "rent": 33000,
-      "rooms": null,
-      "distance": 3.11,
-      "phones": [],
-      "images": [],
-      "posted_earliest": "2026-12-19",
-      "posted_latest": "2026-12-19",
-      "date_reported": "2026-12-19T12:25:07Z",
-      "date_observed": "2026-12-22",
-      "firstSeen": "2026-12-19T12:57:22.079314+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
-      "prices": [
-        {
-          "date": "2026-12-19T12:57:22.079314+00:00",
-          "rent": 33000
-        }
-      ]
-    },
-    {
       "posted_time": "2026-12-19T11:55:26.316000+00:00",
       "id": "6167ccec9cae7923c425",
       "url": "https://www.nawaniwas.com/listing/office-for-rent-borcha-lalitpur-cmxud1oto001n08kxk63ky23d",
@@ -92,7 +17,7 @@
       "date_reported": "2026-12-19T11:55:26.316Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-19T12:57:22.079314+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-19T12:57:22.079314+00:00",
@@ -117,7 +42,7 @@
       "date_reported": "2026-12-15T00:00:00Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-15T08:11:14.072708+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-15T08:11:14.072708+00:00",
@@ -142,7 +67,7 @@
       "date_reported": "2026-12-14T13:03:06.065Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-14T14:05:18.659385+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-14T14:05:18.659385+00:00",
@@ -167,7 +92,7 @@
       "date_reported": "2026-12-11T12:05:52.388Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-11T13:55:11.020334+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-11T13:55:11.020334+00:00",
@@ -192,7 +117,7 @@
       "date_reported": "2026-12-10T12:18:44.525Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-10T14:02:56.972532+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-10T14:02:56.972532+00:00",
@@ -217,7 +142,7 @@
       "date_reported": "2026-12-09T06:58:05.000Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-11T03:53:46.278302+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": []
     },
     {
@@ -237,7 +162,7 @@
       "date_reported": "2026-12-09T06:25:08.000Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-11T03:53:46.278302+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": []
     },
     {
@@ -257,7 +182,7 @@
       "date_reported": "2026-12-03T12:15:16.989Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-03T14:30:31.584439+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-03T14:30:31.584439+00:00",
@@ -282,7 +207,7 @@
       "date_reported": "2026-12-02T12:51:44.606Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-02T16:30:26.270784+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-02T16:30:26.270784+00:00",
@@ -307,7 +232,7 @@
       "date_reported": "2026-11-24T16:29:32Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-02T07:51:38.011685+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-02T07:51:38.011685+00:00",
@@ -332,7 +257,7 @@
       "date_reported": "2026-11-22T09:42:58.369Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -357,7 +282,7 @@
       "date_reported": "2026-11-19T15:45:30.014Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -382,7 +307,7 @@
       "date_reported": "2026-11-19T15:14:24.338Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -407,7 +332,7 @@
       "date_reported": "2026-11-17T11:04:03.872Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -432,7 +357,7 @@
       "date_reported": "2026-10-29T10:50:59.575Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -457,7 +382,7 @@
       "date_reported": "2026-10-10T17:24:23.348Z",
       "date_observed": "2026-12-22",
       "firstSeen": "2026-12-02T08:35:44.953243+00:00",
-      "lastSeen": "2026-12-22T07:21:23.485377+00:00",
+      "lastSeen": "2026-12-22T08:59:35.588232+00:00",
       "prices": [
         {
           "date": "2026-12-02T08:35:44.953243+00:00",
@@ -467,6 +392,147 @@
     }
   ],
   "history": [
+    {
+      "date": "2026-12-22T08:59:35.588232+00:00",
+      "checked": 193,
+      "accepted": 16,
+      "new": 0,
+      "sources": [
+        {
+          "source": "Realty Nepal",
+          "status": "50 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "NepalSpace",
+          "status": "0 candidate links",
+          "pages": 3,
+          "errors": []
+        },
+        {
+          "source": "NiceHomes",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": [
+            "HTTPError: 403 Client Error: Forbidden for url: https://nicehomes.com.np/rent/?location=Lalitpur"
+          ]
+        },
+        {
+          "source": "Gharghaderi",
+          "status": "5 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Basobaas",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Khojdeu",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nepal Niwas",
+          "status": "19 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Ghar Bhada",
+          "status": "6 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Leaf Property Hub",
+          "status": "4 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Hamrobazar",
+          "status": "3 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "CharKilla",
+          "status": "36 candidate links",
+          "pages": 4,
+          "errors": []
+        },
+        {
+          "source": "SastoRent",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Property Door Key",
+          "status": "12 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nepal Real Estate Solution",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": [
+            "ValueError: robots unavailable/disallowed"
+          ]
+        },
+        {
+          "source": "Everest Realty",
+          "status": "6 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Tiger Nivas",
+          "status": "11 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Office Space Nepal",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Rental Nepal",
+          "status": "19 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Nawa Niwas",
+          "status": "19 candidate links",
+          "pages": 1,
+          "errors": []
+        },
+        {
+          "source": "Property Karobar",
+          "status": "0 candidate links",
+          "pages": 1,
+          "errors": []
+        }
+      ],
+      "rejections": {
+        "location_unknown": 80,
+        "publication_date_unknown": 60,
+        "office_use_unconfirmed": 17,
+        "fetch_error": 1,
+        "excluded_or_index": 15,
+        "missing_title": 2
+      },
+      "discovered": 194
+    },
     {
       "date": "2026-12-22T07:21:23.485377+00:00",
       "checked": 222,
@@ -5959,147 +6025,7 @@
         "missing_title": 2
       },
       "discovered": 183
-    },
-    {
-      "date": "2026-12-19T01:09:49.618321+00:00",
-      "checked": 214,
-      "accepted": 15,
-      "new": 0,
-      "sources": [
-        {
-          "source": "Realty Nepal",
-          "status": "50 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "NepalSpace",
-          "status": "16 candidate links",
-          "pages": 8,
-          "errors": []
-        },
-        {
-          "source": "NiceHomes",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": [
-            "HTTPError: 403 Client Error: Forbidden for url: https://nicehomes.com.np/rent/?location=Lalitpur"
-          ]
-        },
-        {
-          "source": "Gharghaderi",
-          "status": "5 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Basobaas",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Khojdeu",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Nepal Niwas",
-          "status": "19 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Ghar Bhada",
-          "status": "8 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Leaf Property Hub",
-          "status": "4 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Hamrobazar",
-          "status": "3 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "CharKilla",
-          "status": "33 candidate links",
-          "pages": 4,
-          "errors": []
-        },
-        {
-          "source": "SastoRent",
-          "status": "0 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Property Door Key",
-          "status": "12 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Nepal Real Estate Solution",
-          "status": "3 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Everest Realty",
-          "status": "4 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Tiger Nivas",
-          "status": "8 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Office Space Nepal",
-          "status": "1 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Rental Nepal",
-          "status": "19 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Nawa Niwas",
-          "status": "17 candidate links",
-          "pages": 1,
-          "errors": []
-        },
-        {
-          "source": "Property Karobar",
-          "status": "13 candidate links",
-          "pages": 1,
-          "errors": []
-        }
-      ],
-      "rejections": {
-        "location_unknown": 82,
-        "fetch_error": 2,
-        "publication_date_unknown": 69,
-        "office_use_unconfirmed": 32,
-        "excluded_or_index": 13,
-        "missing_title": 2,
-        "outside_90_days": 1
-      },
-      "discovered": 216
     }
   ],
-  "updated_at": "2026-12-22T07:21:23.485377+00:00"
+  "updated_at": "2026-12-22T08:59:35.588232+00:00"
 }
