@@ -1,18 +1,25 @@
 {
-  "last_run": "2026-12-22T05:00:07.582243+00:00",
+  "last_run": "2026-12-22T07:21:23.485377+00:00",
   "rejections": {
-    "location_unknown": 82,
-    "publication_date_unknown": 60,
-    "office_use_unconfirmed": 30,
-    "excluded_or_index": 14,
+    "location_unknown": 85,
+    "fetch_error": 5,
+    "publication_date_unknown": 66,
+    "office_use_unconfirmed": 32,
+    "excluded_or_index": 17,
     "missing_title": 2,
-    "fetch_error": 1
+    "outside_90_days": 1
   },
   "details": [
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/house-sale-in-bhangal-best-real-state-14364",
       "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur",
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Gharghaderi",
@@ -50,6 +57,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Nepal Real Estate Solution",
+      "url": "https://realestateinnepal.com/8-ropani-house-for-rent-in-godawari-lalitpur",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/558",
       "reason": "excluded_or_index"
@@ -78,6 +90,12 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/house-sale-in-bhangal--best-property-14363",
       "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur-2",
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Gharghaderi",
@@ -115,6 +133,11 @@
       "reason": "office_use_unconfirmed"
     },
     {
+      "source": "Nepal Real Estate Solution",
+      "url": "https://realestateinnepal.com/premium-office-space-for-rent-in-bakhundol-lalitpur",
+      "reason": "outside_90_days"
+    },
+    {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/462",
       "reason": "office_use_unconfirmed"
@@ -138,6 +161,12 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/semi-banglow-house-sale-in-bhangal-best-property-14362",
       "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/38000-sq-ft-commercial-space-on-rent",
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Gharghaderi",
@@ -175,6 +204,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "Nepal Real Estate Solution",
+      "url": "https://realestateinnepal.com/3bhk-apartment-for-rent-in-sanepa-lalitpur-2500-per-month",
+      "reason": "excluded_or_index"
+    },
+    {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/461",
       "reason": "location_unknown"
@@ -203,6 +237,12 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/house-foe-rent-in-panipokhari-14359",
       "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/commercial-space-for-rent-in-batisputali-kathmandu",
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Gharghaderi",
@@ -237,8 +277,7 @@
     {
       "source": "Everest Realty",
       "url": "https://everestrealty.com.np/property/588",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "excluded_or_index"
     },
     {
       "source": "Tiger Nivas",
@@ -259,6 +298,11 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/house-for-rent-in-budhanilkantha-hattigauda-groung-floor-and-firt-floor-only-14358",
       "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/5000-sq-ft-commercial-space-for-rent-2",
+      "reason": "excluded_or_index"
     },
     {
       "source": "Gharghaderi",
@@ -311,6 +355,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/4bhk-furnished-apartment-for-rent",
+      "reason": "office_use_unconfirmed"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-25-nayabazar-chowk-019e255f3b1d",
       "reason": "publication_date_unknown"
@@ -356,6 +405,12 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/house-for-rent-4",
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/store-front-lalitpur-ward-15-satdobato-to-lagankhel-019dd7b492fe",
       "reason": "publication_date_unknown"
@@ -388,6 +443,11 @@
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-in-kumaripati-man-bhawan-14354",
+      "reason": "publication_date_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/office-space-for-rent-in-lagankhel",
       "reason": "publication_date_unknown"
     },
     {
@@ -426,6 +486,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/4000sq-ft-commercial-building-for-rent",
+      "reason": "publication_date_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/lalitpur/office-lalitpur-ward-18-j8x4j3w-ekantakuna-tikabhairab-rd-karyabinayak-44700-1e5c65aa8552",
       "reason": "publication_date_unknown"
@@ -453,6 +518,11 @@
     {
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/office-space-for-rent-at-naxal-14349",
+      "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/20000-sq-ft-commercial-space-for-rent-2",
       "reason": "location_unknown"
     },
     {
@@ -496,6 +566,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/premium-commercial-office-spaces-for-rent",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-m85vqh8-nepal-5f78c13026f6",
       "reason": "publication_date_unknown"
@@ -531,6 +606,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/1900-sq-ft-commercial-space-for-rent-3",
+      "reason": "location_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-4-f072-44705-nepal-88d66595bc35",
       "reason": "publication_date_unknown"
@@ -559,6 +639,11 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/room-for-rent-|-पुल्चोक-ललितपुर-exclusive-commercial-space-available-sp-14288",
       "reason": "excluded_or_index"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/commercial-spaces-available-for-rent-in-khichapokhari-new-road-kathmandu",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -591,6 +676,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/office-space-for-rent-in-dhobighat-lalitpur",
+      "reason": "publication_date_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/rental/homes/mahalaxmi/office-lalitpur-mahalaxmi-ward-4-m84x3vx-e4cc71ae6702",
       "reason": "publication_date_unknown"
@@ -611,6 +701,11 @@
       "reason": "location_unknown"
     },
     {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/4500-sqft-commercial-property-for-rent-in-ekantakuna-lalitpur",
+      "reason": "publication_date_unknown"
+    },
+    {
       "source": "Nepal Niwas",
       "url": "https://nepalniwas.com/properties/nepal/office-space-for-rent",
       "reason": "location_unknown"
@@ -629,6 +724,11 @@
       "source": "Realty Nepal",
       "url": "https://www.realtynepal.com/property/commercial-space-for-rent-–-tinkunekoteshwor-14262",
       "reason": "location_unknown"
+    },
+    {
+      "source": "NepalSpace",
+      "url": "https://nepalspace.com/properties/3-ropani-land-for-sale-in-bakhundol-height-lalitpur-12",
+      "reason": "publication_date_unknown"
     },
     {
       "source": "Nepal Niwas",
@@ -965,13 +1065,9 @@
     },
     {
       "source": "NepalSpace",
-      "status": "0 candidate links",
-      "pages": 3,
-      "errors": [
-        "ValueError: robots unavailable/disallowed",
-        "ValueError: robots unavailable/disallowed",
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "status": "16 candidate links",
+      "pages": 8,
+      "errors": []
     },
     {
       "source": "NiceHomes",
@@ -1043,11 +1139,9 @@
     },
     {
       "source": "Nepal Real Estate Solution",
-      "status": "0 candidate links",
+      "status": "3 candidate links",
       "pages": 1,
-      "errors": [
-        "ValueError: robots unavailable/disallowed"
-      ]
+      "errors": []
     },
     {
       "source": "Everest Realty",
