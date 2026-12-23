@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-23T07:20:43.975447+00:00",
+  "last_run": "2026-12-23T08:59:31.161000+00:00",
   "rejections": {
     "location_unknown": 86,
-    "office_use_unconfirmed": 30,
-    "publication_date_unknown": 69,
+    "fetch_error": 3,
+    "publication_date_unknown": 67,
+    "office_use_unconfirmed": 29,
     "excluded_or_index": 16,
     "missing_title": 2,
-    "outside_90_days": 1,
-    "fetch_error": 1
+    "outside_90_days": 1
   },
   "details": [
     {
@@ -18,7 +18,8 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/2bk-flat-for-rent-in-imadol-lalitpur",
-      "reason": "office_use_unconfirmed"
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Gharghaderi",
@@ -69,11 +70,6 @@
       "source": "Tiger Nivas",
       "url": "https://tigernivas.com/properties/house-kaski-e0f25edc",
       "reason": "location_unknown"
-    },
-    {
-      "source": "Office Space Nepal",
-      "url": "https://www.officespacenepal.com/office_details/office-space-for-rent-at-kupandol-lalitpur",
-      "reason": "publication_date_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -168,7 +164,8 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/38000-sq-ft-commercial-space-on-rent",
-      "reason": "publication_date_unknown"
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Gharghaderi",
@@ -263,8 +260,7 @@
     {
       "source": "Leaf Property Hub",
       "url": "https://leafpropertyhub.com/properties/khumaltar-house-333",
-      "reason": "fetch_error",
-      "detail": "ConnectionError"
+      "reason": "office_use_unconfirmed"
     },
     {
       "source": "CharKilla",
@@ -359,7 +355,8 @@
     {
       "source": "NepalSpace",
       "url": "https://nepalspace.com/properties/4bhk-furnished-apartment-for-rent",
-      "reason": "office_use_unconfirmed"
+      "reason": "fetch_error",
+      "detail": "ReadTimeout"
     },
     {
       "source": "Nepal Niwas",
@@ -1138,9 +1135,11 @@
     },
     {
       "source": "Office Space Nepal",
-      "status": "1 candidate links",
+      "status": "0 candidate links",
       "pages": 1,
-      "errors": []
+      "errors": [
+        "ValueError: robots unavailable/disallowed"
+      ]
     },
     {
       "source": "Rental Nepal",
