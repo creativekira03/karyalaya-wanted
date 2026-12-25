@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-24T22:53:38.058561+00:00",
+  "last_run": "2026-12-25T01:17:13.680001+00:00",
   "rejections": {
     "rental_unconfirmed": 1,
     "publication_date_unknown": 66,
     "location_unknown": 84,
     "office_use_unconfirmed": 31,
-    "excluded_or_index": 17,
+    "excluded_or_index": 16,
     "missing_title": 2,
     "outside_90_days": 1
   },
@@ -472,8 +472,8 @@
     },
     {
       "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/house-kaski-ba2b3c57",
-      "reason": "excluded_or_index"
+      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
+      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -511,11 +511,6 @@
       "reason": "publication_date_unknown"
     },
     {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/apartment-kathmandu-f42b7fdd",
-      "reason": "location_unknown"
-    },
-    {
       "source": "Rental Nepal",
       "url": "https://www.rentalnepal.com/property/office-space-available-for-rent-14337",
       "reason": "location_unknown"
@@ -548,6 +543,11 @@
     {
       "source": "Property Door Key",
       "url": "https://propertydoorkey.com/property/commercial-space-for-rent-baneshwor",
+      "reason": "location_unknown"
+    },
+    {
+      "source": "Tiger Nivas",
+      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
       "reason": "location_unknown"
     },
     {
@@ -584,11 +584,6 @@
       "source": "CharKilla",
       "url": "https://www.charkilla.com/properties/-commercial-space-rent-in-tachikhel-lalitpur--BA-C-561",
       "reason": "publication_date_unknown"
-    },
-    {
-      "source": "Tiger Nivas",
-      "url": "https://tigernivas.com/properties/fully-furnished-house-for-rent-at-tahachal-bagaicha-marga-db3b23fe",
-      "reason": "location_unknown"
     },
     {
       "source": "Rental Nepal",
@@ -1116,7 +1111,7 @@
     },
     {
       "source": "Tiger Nivas",
-      "status": "12 candidate links",
+      "status": "11 candidate links",
       "pages": 1,
       "errors": []
     },
